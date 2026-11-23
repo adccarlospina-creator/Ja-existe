@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-11-22T08:58:28.589711+00:00",
+  "recolhido_em_utc": "2026-11-23T09:37:03.047360+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -52,45 +52,52 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "This is what can happen if too many devices are sharing your home network",
+      "titulo_original": "How to use AI glasses as a teleprompter",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2319295/what-can-happen-too-many-devices-on-home-network/",
-      "data_original": "Sun, 22 Nov 2026 00:45:00 +0000",
+      "url": "https://www.engadget.com/2319553/how-to-use-ai-glasses-as-teleprompter/",
+      "data_original": "Sun, 22 Nov 2026 23:30:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "How to calibrate your 3D printer (and why you should)",
+      "titulo_original": "What the tiny key icon means on your Android device",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2310980/how-to-calibrate-3d-printer-why-should/",
-      "data_original": "Sat, 21 Nov 2026 23:45:00 +0000",
+      "url": "https://www.engadget.com/2319509/what-tiny-key-icon-means-android-device/",
+      "data_original": "Sun, 22 Nov 2026 20:30:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Six products and services Google discontinued in 2026",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2319181/google-products-services-discontinued-2026/",
-      "data_original": "Sat, 21 Nov 2026 23:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "What's new with Apple's latest Siri Remote, and does your old Apple TV support it?",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2319050/whats-new-siri-remote-does-older-apple-tv-support/",
-      "data_original": "Sat, 21 Nov 2026 21:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The UN fails to agree on rules regulating ‘killer robots’",
+      "titulo_original": "Binding of Isaac developer removes AI music from Repentance Plus",
       "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-      "data_original": "2026-11-21T15:03:37-05:00",
+      "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
+      "data_original": "2026-11-22T12:25:20-05:00",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
+      "titulo_original": "Protesters storm Meta offices in India",
       "fonte": "The Verge",
-      "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-      "data_original": "2026-11-21T09:00:00-05:00",
+      "url": "https://www.theverge.com/tech/1039732/protesters-storm-meta-offices-in-india",
+      "data_original": "2026-11-22T10:15:07-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI’s chief scientist has thoughts on how to limit AI development",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
+      "data_original": "Sun, 22 Nov 2026 21:14:07 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The best apps to make new friends right now",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/22/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "data_original": "Sun, 22 Nov 2026 21:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "TechCrunch Mobility: A/B testing robots vs. humans",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/22/techcrunch-mobility-a-b-testing-robots-vs-humans/",
+      "data_original": "Sun, 22 Nov 2026 17:06:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -133,6 +140,48 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
       "data_original": "Fri, 20 Nov 2026 19:32:08 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "This is what can happen if too many devices are sharing your home network",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2319295/what-can-happen-too-many-devices-on-home-network/",
+      "data_original": "Sun, 22 Nov 2026 00:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How to calibrate your 3D printer (and why you should)",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2310980/how-to-calibrate-3d-printer-why-should/",
+      "data_original": "Sat, 21 Nov 2026 23:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Six products and services Google discontinued in 2026",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2319181/google-products-services-discontinued-2026/",
+      "data_original": "Sat, 21 Nov 2026 23:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "What's new with Apple's latest Siri Remote, and does your old Apple TV support it?",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2319050/whats-new-siri-remote-does-older-apple-tv-support/",
+      "data_original": "Sat, 21 Nov 2026 21:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The UN fails to agree on rules regulating ‘killer robots’",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
+      "data_original": "2026-11-21T15:03:37-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
+      "data_original": "2026-11-21T09:00:00-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -651,55 +700,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
       "data_original": "2026-11-15T14:15:43-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple’s first smart glasses are coming together",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1033968/apples-first-smart-glasses-are-coming-together",
-      "data_original": "2026-11-15T11:59:16-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The Sony Aibo was a robot revolution dressed like a dog",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/podcast/1033948/sony-aibo-robot-dog-version-history",
-      "data_original": "2026-11-15T08:57:30-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple launches new app to study how people use AI for health",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/",
-      "data_original": "Mon, 16 Nov 2026 01:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
-      "data_original": "Sun, 15 Nov 2026 23:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Is bad news for Jensen Huang also bad news for the AI industry?",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-      "data_original": "Sun, 15 Nov 2026 21:56:35 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Flaming Hydra’s new Kickstarter campaign rethinks e-book ownership and digital lending",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/15/flaming-hydras-new-kickstarter-campaign-rethinks-e-book-ownership-and-digital-lending/",
-      "data_original": "Sun, 15 Nov 2026 18:29:14 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The tech products we enthusiastically recommend this holiday season",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/15/the-tech-products-we-enthusiastically-recommend-this-holiday-season/",
-      "data_original": "Sun, 15 Nov 2026 16:00:00 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

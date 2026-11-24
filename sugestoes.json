@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-11-23T09:37:03.047360+00:00",
+  "recolhido_em_utc": "2026-11-24T09:21:32.083452+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -49,6 +49,111 @@
       "fonte": "Nuno Agonia (YouTube)",
       "url": "https://www.youtube.com/watch?v=2uF3PBvaY0k",
       "data_original": "2026-09-11T16:03:24+00:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "New leaks reveal the iPhone 18e will have a redesigned camera plateau",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/",
+      "data_original": "Mon, 23 Nov 2026 20:57:55 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The infamous GTA 6 hacker has been released after pleading guilty",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2325643/the-infamous-gta-6-hacker-has-been-released-after-pleading-guilty/",
+      "data_original": "Mon, 23 Nov 2026 19:42:43 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "These underrated smart rings are more affordable than the Oura Ring 5",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2320286/underrated-smart-rings-more-affordable-oura-ring-5/",
+      "data_original": "Mon, 23 Nov 2026 19:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google alternative Kagi launches an email service",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative",
+      "data_original": "2026-11-23T19:02:52-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The hacker behind early GTA VI leaks has been sentenced — and released",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/games/1040966/arion-kurtaj-gta-vi-leaks-sentenced-released",
+      "data_original": "2026-11-23T18:25:01-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Ladybird, the first new browser engine in years, is now available to test",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1040872/ladybird-indie-browser-engine-alpha-testing",
+      "data_original": "2026-11-23T17:38:09-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The Apple Watch Series 12 is cheaper than ever ahead of Black Friday",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1034512/apple-watch-series-12-black-friday-deal-sale",
+      "data_original": "2026-11-23T16:36:48-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI data centers throw another wrench into chaotic UN climate talks",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
+      "data_original": "2026-11-23T16:09:37-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Apple renews Ted Lasso for season 5",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/entertainment/1040699/ted-lasso-season-5-apple-tv",
+      "data_original": "2026-11-23T15:56:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+      "data_original": "Mon, 23 Nov 2026 22:05:50 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+      "data_original": "Mon, 23 Nov 2026 22:02:05 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
+      "data_original": "Mon, 23 Nov 2026 19:14:46 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+      "data_original": "Mon, 23 Nov 2026 17:14:23 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Dutch privacy authority urges consumers not to buy ‘pervert glasses’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/23/dutch-privacy-authority-urges-consumers-not-to-buy-pervert-glasses/",
+      "data_original": "Mon, 23 Nov 2026 15:29:49 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
+      "data_original": "Mon, 23 Nov 2026 14:43:03 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -570,13 +675,6 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "The Apple Watch Series 12 is cheaper than ever ahead of Black Friday",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1034512/apple-watch-series-12-black-friday-deal-sale",
-      "data_original": "2026-11-16T14:50:47-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
       "titulo_original": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months",
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
@@ -602,104 +700,6 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/16/island-is-a-new-screen-time-app-that-turns-staying-off-your-phone-into-a-game/",
       "data_original": "Mon, 16 Nov 2026 18:54:18 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "FBI says Artex AI open source hacking tool used to breach networks in ‘under three hours’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
-      "data_original": "Mon, 16 Nov 2026 17:36:43 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Jordan Belfort’s new AI voice startup, Tone, wants to sell like the ‘Wolf of Wall Street’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/16/jordan-belforts-new-ai-voice-startup-tone-wants-to-sell-like-the-wolf-of-wall-street/",
-      "data_original": "Mon, 16 Nov 2026 17:10:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI will embed safety researchers to investigate AI subversion",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/",
-      "data_original": "Mon, 16 Nov 2026 17:02:43 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/",
-      "data_original": "Mon, 16 Nov 2026 17:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Serena Williams winds down her VC firm, launches new fund, seeks $200M",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/16/serena-williams-winds-down-her-vc-firm-launches-new-fund-targets-200m/",
-      "data_original": "Mon, 16 Nov 2026 16:06:30 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Audible turns to AI to help users discover audiobooks",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/16/audible-turns-to-ai-to-help-users-discover-audiobooks/",
-      "data_original": "Mon, 16 Nov 2026 15:52:19 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "US tightens AI chip export controls to deter Chinese companies from accessing compute remotely",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/",
-      "data_original": "Mon, 16 Nov 2026 15:02:34 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple's new research app is designed to make AI health tools more user-friendly",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2317303/apple-new-research-app-designed-to-make-ai-health-tools-user-friendly/",
-      "data_original": "Mon, 16 Nov 2026 06:06:05 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The oldest gadget in your house could be your home network's biggest security hole",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2314057/home-network-oldest-device-could-be-biggest-security-risk/",
-      "data_original": "Mon, 16 Nov 2026 01:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Why your Wi-Fi slows down when more devices connect",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2313934/wifi-slows-down-when-devices-connect/",
-      "data_original": "Sun, 15 Nov 2026 23:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How long can a 1000 watt-hour power station run your devices?",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2313932/how-long-1000-watt-power-station-run-devices/",
-      "data_original": "Sun, 15 Nov 2026 23:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "You can control your other devices with this resourceful Apple feature",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2313890/apple-switch-control-feature-on-other-devices/",
-      "data_original": "Sun, 15 Nov 2026 20:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple’s new study looks to improve the effectiveness of AI health tools",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools",
-      "data_original": "2026-11-15T20:26:56-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-      "data_original": "2026-11-15T14:15:43-05:00",
       "estado": "POR VERIFICAR"
     }
   ],

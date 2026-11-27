@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-11-26T09:22:26.433629+00:00",
+  "recolhido_em_utc": "2026-11-27T09:23:47.404985+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -52,6 +52,27 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/",
+      "data_original": "Thu, 26 Nov 2026 18:09:18 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Man sentenced to 47 months in prison after using AI to impersonate streamer N3on",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2329150/man-sentenced-to-47-month-prison-sentence-after-using-ai-impersonate-streamer/",
+      "data_original": "Thu, 26 Nov 2026 15:50:37 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "SpaceX gets FCC approval to deploy 1 million satellites for its AI orbital data center",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center/",
+      "data_original": "Thu, 26 Nov 2026 11:01:32 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "New York state bans AI chatbot toys for kids",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/",
@@ -84,6 +105,55 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/",
       "data_original": "Wed, 25 Nov 2026 16:03:17 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
+      "data_original": "2026-11-26T11:38:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "FCC approves SpaceX plan to put AI data centers in space",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+      "data_original": "Wed, 25 Nov 2026 20:56:44 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "data_original": "Wed, 25 Nov 2026 20:03:27 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "data_original": "Wed, 25 Nov 2026 19:44:24 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Want to buy your kid an AI toy this Christmas? Not in New York",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+      "data_original": "Wed, 25 Nov 2026 18:11:46 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "data_original": "Wed, 25 Nov 2026 17:35:58 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+      "data_original": "Wed, 25 Nov 2026 14:10:18 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -147,48 +217,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/column/1041761/optimizer-peptide-parties-afterglow",
       "data_original": "2026-11-25T13:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "FCC approves SpaceX plan to put AI data centers in space",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-      "data_original": "Wed, 25 Nov 2026 20:56:44 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "data_original": "Wed, 25 Nov 2026 20:03:27 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "data_original": "Wed, 25 Nov 2026 19:44:24 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "data_original": "Wed, 25 Nov 2026 18:11:46 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "data_original": "Wed, 25 Nov 2026 17:35:58 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "data_original": "Wed, 25 Nov 2026 14:10:18 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -672,34 +700,6 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2321312/waymo-pauses-service-in-san-francisco-after-robotaxis-get-stuck-on-flooded-streets/",
       "data_original": "Wed, 18 Nov 2026 23:23:57 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Xreal Aura review: Solid AR glasses hampered by Google's half-baked Android XR",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2320945/xreal-aura-review/",
-      "data_original": "Wed, 18 Nov 2026 19:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "GTA 6 launch day: Live updates on the biggest game of the year",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2320788/gta-vi-launch-day-live-blog/",
-      "data_original": "Wed, 18 Nov 2026 18:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI found a hole in Java, and it starts with 'AAAAAAAA...'",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2320797/ai-found-a-hole-in-java-and-it-starts-with-aaaaaaaa/",
-      "data_original": "Wed, 18 Nov 2026 17:59:47 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "YouTube will start boosting public view counts when you watch on a TV",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2320163/youtube-will-start-boosting-public-view-counts-when-you-watch-on-a-tv/",
-      "data_original": "Wed, 18 Nov 2026 06:08:00 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

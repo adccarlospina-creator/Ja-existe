@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-11-27T09:23:47.404985+00:00",
+  "recolhido_em_utc": "2026-11-28T09:03:15.431613+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -52,6 +52,27 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "LA school district blocks Google's AI search features",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
+      "data_original": "Fri, 27 Nov 2026 22:00:08 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Samsung is reportedly giving its camera app an AI mode",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2329765/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/",
+      "data_original": "Fri, 27 Nov 2026 20:06:02 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI countersues Apple and accuses it of stealing trade secrets",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
+      "data_original": "Fri, 27 Nov 2026 19:44:38 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/",
@@ -73,45 +94,17 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "New York state bans AI chatbot toys for kids",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/",
-      "data_original": "Thu, 26 Nov 2026 06:02:48 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "We reviewed these 10 gadgets, and they're now on sale for Black Friday",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2328876/black-friday-2026-deals-on-reviewed-gadgets/",
-      "data_original": "Wed, 25 Nov 2026 23:36:46 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "7 gadgets that'll instantly upgrade your Thanksgiving feast",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2328767/gadgets-instantly-upgrade-thanksgiving-feast/",
-      "data_original": "Wed, 25 Nov 2026 21:41:43 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "State AGs are trying to stop Character.AI from auctioning off users' chat histories",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/",
-      "data_original": "Wed, 25 Nov 2026 20:04:07 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Nothing's Ear (note) is a pair of earbuds with built-in AI notetaking",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/",
-      "data_original": "Wed, 25 Nov 2026 16:03:17 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
+      "titulo_original": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
       "fonte": "The Verge",
-      "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
-      "data_original": "2026-11-26T11:38:00-05:00",
+      "url": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
+      "data_original": "2026-11-27T18:32:17-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The new iPad Mini is getting its first major discount for Black Friday",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
+      "data_original": "2026-11-27T17:30:00-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -154,6 +147,48 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
       "data_original": "Wed, 25 Nov 2026 14:10:18 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "New York state bans AI chatbot toys for kids",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/",
+      "data_original": "Thu, 26 Nov 2026 06:02:48 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "We reviewed these 10 gadgets, and they're now on sale for Black Friday",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2328876/black-friday-2026-deals-on-reviewed-gadgets/",
+      "data_original": "Wed, 25 Nov 2026 23:36:46 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "7 gadgets that'll instantly upgrade your Thanksgiving feast",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2328767/gadgets-instantly-upgrade-thanksgiving-feast/",
+      "data_original": "Wed, 25 Nov 2026 21:41:43 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "State AGs are trying to stop Character.AI from auctioning off users' chat histories",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/",
+      "data_original": "Wed, 25 Nov 2026 20:04:07 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Nothing's Ear (note) is a pair of earbuds with built-in AI notetaking",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/",
+      "data_original": "Wed, 25 Nov 2026 16:03:17 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
+      "data_original": "2026-11-26T11:38:00-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -665,41 +700,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
       "data_original": "2026-11-19T15:05:06-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Some creators are skeptical of Instagram’s new affiliate program",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/news/1037951/instagram-amazon-affiliate-links-influencers-ads",
-      "data_original": "2026-11-19T14:12:30-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-      "data_original": "Thu, 19 Nov 2026 17:38:40 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
-      "data_original": "Thu, 19 Nov 2026 16:19:41 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic’s IPO puts AI’s circular financing boom to the test",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
-      "data_original": "Thu, 19 Nov 2026 14:54:39 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Waymo pauses service in San Francisco after robotaxis get stuck on flooded streets",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2321312/waymo-pauses-service-in-san-francisco-after-robotaxis-get-stuck-on-flooded-streets/",
-      "data_original": "Wed, 18 Nov 2026 23:23:57 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

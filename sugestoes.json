@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-11-28T09:03:15.431613+00:00",
+  "recolhido_em_utc": "2026-11-29T09:02:19.450631+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -49,6 +49,125 @@
       "fonte": "Nuno Agonia (YouTube)",
       "url": "https://www.youtube.com/watch?v=iYDhhJJUlX8",
       "data_original": "2026-09-28T15:37:19+00:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How long is a new smart TV actually supposed to last?",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
+      "data_original": "Sun, 29 Nov 2026 00:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Why you should consider using your old phone as a smart home remote",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote/",
+      "data_original": "Sat, 28 Nov 2026 23:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How far can you track a Samsung SmartTag?",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/",
+      "data_original": "Sat, 28 Nov 2026 21:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "6 emergency gadgets you should keep in your car this winter",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2326043/emergency-car-gadgets-winter-essentials/",
+      "data_original": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Using your phone to scan a barcode and identify products is surprisingly easy",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2326033/use-phone-scan-barcode-identify-products-surprisingly-easy/",
+      "data_original": "Sat, 28 Nov 2026 20:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "data_original": "2026-11-28T16:15:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "People are pissed about Shrek 5’s new look",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "data_original": "2026-11-28T15:04:57-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "data_original": "2026-11-28T14:15:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "data_original": "2026-11-28T11:04:47-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "data_original": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "This new sports app is designed specifically for women’s sports",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "data_original": "Sat, 28 Nov 2026 16:43:39 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "data_original": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "FCC approves SpaceX plan to put AI data centers in space",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+      "data_original": "Wed, 25 Nov 2026 20:56:44 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "data_original": "Wed, 25 Nov 2026 20:03:27 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "data_original": "Wed, 25 Nov 2026 19:44:24 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Want to buy your kid an AI toy this Christmas? Not in New York",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+      "data_original": "Wed, 25 Nov 2026 18:11:46 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "data_original": "Wed, 25 Nov 2026 17:35:58 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -105,41 +224,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
       "data_original": "2026-11-27T17:30:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "FCC approves SpaceX plan to put AI data centers in space",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-      "data_original": "Wed, 25 Nov 2026 20:56:44 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "data_original": "Wed, 25 Nov 2026 20:03:27 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "data_original": "Wed, 25 Nov 2026 19:44:24 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "data_original": "Wed, 25 Nov 2026 18:11:46 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "data_original": "Wed, 25 Nov 2026 17:35:58 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -616,90 +700,6 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2322827/ray-ban-meta-gen-3-review/",
       "data_original": "Fri, 20 Nov 2026 14:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI is testing Dots personal agents on its $20 per month Plus tier",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier/",
-      "data_original": "Fri, 20 Nov 2026 07:31:25 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-      "data_original": "2026-11-20T13:50:19-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google says it’s going to shut off Google Assistant on smart speakers next year",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1038834/google-assistant-smart-speakers-nest-app-killed-shut-down",
-      "data_original": "2026-11-20T13:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Want to see your live AI usage on your Mac’s icons? This clever new app lets you",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/19/want-to-see-your-live-ai-usage-on-your-macs-icons-this-clever-new-app-lets-you/",
-      "data_original": "Thu, 19 Nov 2026 22:33:26 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta’s new Muse Charm device may cost $300",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
-      "data_original": "Thu, 19 Nov 2026 21:58:06 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "These tech outages are giving Y2K, AI agent style",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
-      "data_original": "Thu, 19 Nov 2026 21:42:31 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Job posting seemingly confirms Apple is working on its own AI agent for coding and other tasks",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2322586/job-posting-seemingly-confirms-apple-is-working-on-its-own-ai-agent-for-coding-and-other-tasks/",
-      "data_original": "Fri, 20 Nov 2026 00:03:22 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Employees call out Google over AI Search in schools",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2322304/employees-call-out-google-over-ai-search-in-schools/",
-      "data_original": "Thu, 19 Nov 2026 20:00:12 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Ubisoft lays off 166 more workers, opens a generative AI studio",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2322205/ubisoft-lays-off-166-more-workers-opens-a-generative-ai-studio/",
-      "data_original": "Thu, 19 Nov 2026 19:06:04 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple HomePod mini 2 review: A necessary, but underwhelming update",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2321939/apple-homepod-mini-2-review/",
-      "data_original": "Thu, 19 Nov 2026 17:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple is hiring engineers to build its own AI agent",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-      "data_original": "2026-11-19T17:31:41-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google is putting AI chats right on the homepage",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
-      "data_original": "2026-11-19T15:05:06-05:00",
       "estado": "POR VERIFICAR"
     }
   ],

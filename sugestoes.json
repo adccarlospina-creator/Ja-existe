@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-11-29T09:02:19.450631+00:00",
+  "recolhido_em_utc": "2026-11-30T09:40:07.464441+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -49,6 +49,55 @@
       "fonte": "Nuno Agonia (YouTube)",
       "url": "https://www.youtube.com/watch?v=iYDhhJJUlX8",
       "data_original": "2026-09-28T15:37:19+00:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "data_original": "Sun, 29 Nov 2026 21:54:57 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "data_original": "Sun, 29 Nov 2026 21:29:31 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Is the newsletter business slowing down?",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "data_original": "Sun, 29 Nov 2026 20:20:12 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The best gadgets to gift the readers in your life this holiday season",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+      "data_original": "Sun, 29 Nov 2026 15:04:15 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "data_original": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "This new sports app is designed specifically for women’s sports",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "data_original": "Sat, 28 Nov 2026 16:43:39 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "data_original": "Sat, 28 Nov 2026 14:00:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -112,27 +161,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
       "data_original": "2026-11-28T11:04:47-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "data_original": "Sat, 28 Nov 2026 17:46:47 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "This new sports app is designed specifically for women’s sports",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "data_original": "Sat, 28 Nov 2026 16:43:39 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "data_original": "Sat, 28 Nov 2026 14:00:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -672,34 +700,6 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
       "data_original": "Fri, 20 Nov 2026 00:56:01 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Signal now blocks screenshots by default to stymie AI agents",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2323574/signal-now-blocks-screenshots-by-default-to-stymie-ai-agents/",
-      "data_original": "Fri, 20 Nov 2026 20:18:09 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI brings its collaborative Space hubs to Plus users",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2323016/openai-brings-its-collaborative-space-hubs-to-plus-users/",
-      "data_original": "Fri, 20 Nov 2026 18:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Nothing's AI device debuts December 8, and it looks like two vapes stuck together",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2323187/nothings-ai-device-debuts-december-8-and-it-looks-like-two-vapes-stuck-together/",
-      "data_original": "Fri, 20 Nov 2026 17:32:02 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Ray-Ban Meta (Gen 3) review: Minor upgrades that cost too much",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2322827/ray-ban-meta-gen-3-review/",
-      "data_original": "Fri, 20 Nov 2026 14:30:00 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

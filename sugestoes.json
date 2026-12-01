@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-11-30T09:40:07.464441+00:00",
+  "recolhido_em_utc": "2026-12-01T10:46:28.554986+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -49,6 +49,146 @@
       "fonte": "Nuno Agonia (YouTube)",
       "url": "https://www.youtube.com/watch?v=iYDhhJJUlX8",
       "data_original": "2026-09-28T15:37:19+00:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Apple claims in court filing that OpenAI stole 481 trade secrets",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+      "data_original": "Tue, 01 Dec 2026 10:37:21 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Apple Calendar users are getting two new features with iOS 27.3",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
+      "data_original": "Mon, 30 Nov 2026 21:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google is adding a new way to opt out of its AI training programs",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+      "data_original": "Mon, 30 Nov 2026 20:57:05 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Fraimic review: A compelling AI art frame that doesn't need a subscription",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
+      "data_original": "Mon, 30 Nov 2026 19:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Five useful features you will only find on Apple devices",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2328000/apple-devices-exclusive-features/",
+      "data_original": "Mon, 30 Nov 2026 19:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
+      "data_original": "2026-11-30T19:44:30-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic says its AI hasn’t broken current encryption standards",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "data_original": "2026-11-30T18:06:28-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "data_original": "Tue, 01 Dec 2026 08:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "data_original": "Tue, 01 Dec 2026 08:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Eight Sleep offers free replacements after update disables some of its older devices",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+      "data_original": "Tue, 01 Dec 2026 06:54:40 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Nine European gadgets worth gifting this holiday season",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "data_original": "Mon, 30 Nov 2026 22:40:40 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "data_original": "Mon, 30 Nov 2026 21:17:40 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "data_original": "Mon, 30 Nov 2026 20:09:28 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "data_original": "Mon, 30 Nov 2026 17:28:24 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "data_original": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google backtracks on controversial AI training policy",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "data_original": "Mon, 30 Nov 2026 16:44:41 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "data_original": "Mon, 30 Nov 2026 16:15:45 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "data_original": "Mon, 30 Nov 2026 15:59:45 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+      "data_original": "Mon, 30 Nov 2026 15:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "data_original": "Mon, 30 Nov 2026 15:05:53 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -560,146 +700,6 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2319553/how-to-use-ai-glasses-as-teleprompter/",
       "data_original": "Sun, 22 Nov 2026 23:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "What the tiny key icon means on your Android device",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2319509/what-tiny-key-icon-means-android-device/",
-      "data_original": "Sun, 22 Nov 2026 20:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Binding of Isaac developer removes AI music from Repentance Plus",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-      "data_original": "2026-11-22T12:25:20-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Protesters storm Meta offices in India",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1039732/protesters-storm-meta-offices-in-india",
-      "data_original": "2026-11-22T10:15:07-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-      "data_original": "Sun, 22 Nov 2026 21:14:07 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The best apps to make new friends right now",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/22/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "data_original": "Sun, 22 Nov 2026 21:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "TechCrunch Mobility: A/B testing robots vs. humans",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/22/techcrunch-mobility-a-b-testing-robots-vs-humans/",
-      "data_original": "Sun, 22 Nov 2026 17:06:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "data_original": "Sat, 21 Nov 2026 21:37:10 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Here are the top AI agents that can live in your text messages",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-      "data_original": "Sat, 21 Nov 2026 17:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-      "data_original": "Sat, 21 Nov 2026 16:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now/",
-      "data_original": "Fri, 20 Nov 2026 20:58:29 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-      "data_original": "Fri, 20 Nov 2026 19:53:41 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-      "data_original": "Fri, 20 Nov 2026 19:32:08 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "This is what can happen if too many devices are sharing your home network",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2319295/what-can-happen-too-many-devices-on-home-network/",
-      "data_original": "Sun, 22 Nov 2026 00:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How to calibrate your 3D printer (and why you should)",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2310980/how-to-calibrate-3d-printer-why-should/",
-      "data_original": "Sat, 21 Nov 2026 23:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Six products and services Google discontinued in 2026",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2319181/google-products-services-discontinued-2026/",
-      "data_original": "Sat, 21 Nov 2026 23:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "What's new with Apple's latest Siri Remote, and does your old Apple TV support it?",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2319050/whats-new-siri-remote-does-older-apple-tv-support/",
-      "data_original": "Sat, 21 Nov 2026 21:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The UN fails to agree on rules regulating ‘killer robots’",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-      "data_original": "2026-11-21T15:03:37-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-      "data_original": "2026-11-21T09:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Six AI-powered gadgets that could make your home office smarter",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-      "data_original": "Fri, 20 Nov 2026 14:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple may be developing its own AI agent that runs your Mac",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-      "data_original": "Fri, 20 Nov 2026 00:56:01 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

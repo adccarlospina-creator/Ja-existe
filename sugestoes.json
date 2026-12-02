@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-01T10:46:28.554986+00:00",
+  "recolhido_em_utc": "2026-12-02T10:44:13.036307+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -49,6 +49,160 @@
       "fonte": "Nuno Agonia (YouTube)",
       "url": "https://www.youtube.com/watch?v=iYDhhJJUlX8",
       "data_original": "2026-09-28T15:37:19+00:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Lego is finally letting people buy extra Smart Bricks for $30 each",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
+      "data_original": "Wed, 02 Dec 2026 09:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The accuracy of Fitbit, Apple Watch and other sleep trackers might surprise you",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study/",
+      "data_original": "Wed, 02 Dec 2026 00:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google's push for AI in schools sparks class action suit from parents",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
+      "data_original": "Tue, 01 Dec 2026 21:25:31 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "3 unexpected devices you can run off a 10,000mAh power bank",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2329592/unexpected-devices-run-off-10000-mah-power-bank/",
+      "data_original": "Tue, 01 Dec 2026 21:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/",
+      "data_original": "Tue, 01 Dec 2026 19:37:44 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "December's Android Drop brings Tap to Share and ASL transcription to more devices",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/",
+      "data_original": "Tue, 01 Dec 2026 19:08:38 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "What is Smart Stack on your Apple Watch and how should you use it?",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2329297/apple-watch-smart-stack-how-use-explained/",
+      "data_original": "Tue, 01 Dec 2026 17:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Breville Spiral Luxe review: A pricey pour-over machine that needs fine-tuning",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2332178/breville-spiral-luxe-review/",
+      "data_original": "Tue, 01 Dec 2026 17:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+      "data_original": "2026-12-02T05:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google will allow you to opt out of AI training without losing your search history",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "data_original": "2026-12-01T17:15:33-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "data_original": "2026-12-01T15:45:10-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta is launching a new app to help you find local events",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+      "data_original": "2026-12-01T15:18:03-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+      "data_original": "Wed, 02 Dec 2026 07:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "You can now use Claude by talking to your Apple Watch",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "data_original": "Tue, 01 Dec 2026 23:25:16 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "data_original": "Tue, 01 Dec 2026 21:31:12 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "data_original": "Tue, 01 Dec 2026 21:21:29 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "There’s a lot of open-source robotics data all of a sudden",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "data_original": "Tue, 01 Dec 2026 20:50:04 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI data startup Eon raises $250M at $7B valuation",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "data_original": "Tue, 01 Dec 2026 19:38:52 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "data_original": "Tue, 01 Dec 2026 18:59:25 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "data_original": "Tue, 01 Dec 2026 17:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "data_original": "Tue, 01 Dec 2026 17:15:52 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+      "data_original": "Tue, 01 Dec 2026 15:18:24 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -546,160 +700,6 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
       "data_original": "Tue, 24 Nov 2026 18:02:59 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "data_original": "Tue, 24 Nov 2026 17:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-      "data_original": "Tue, 24 Nov 2026 16:46:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Uber and Nuro begin driverless testing of Lucid robotaxis ahead of 2027 launch",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/uber-and-nuro-begin-driverless-testing-of-lucid-robotaxis-ahead-of-2027-launch/",
-      "data_original": "Tue, 24 Nov 2026 16:40:46 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/",
-      "data_original": "Tue, 24 Nov 2026 16:10:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Pinterest will now let parents limit the AI-generated content their teens see",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-      "data_original": "Tue, 24 Nov 2026 16:02:37 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Fui à nova loja ACTION em Portugal… e gastei MAIS do que devia! 😂",
-      "fonte": "Nuno Agonia (YouTube)",
-      "url": "https://www.youtube.com/watch?v=2uF3PBvaY0k",
-      "data_original": "2026-09-11T16:03:24+00:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "New leaks reveal the iPhone 18e will have a redesigned camera plateau",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/",
-      "data_original": "Mon, 23 Nov 2026 20:57:55 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The infamous GTA 6 hacker has been released after pleading guilty",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2325643/the-infamous-gta-6-hacker-has-been-released-after-pleading-guilty/",
-      "data_original": "Mon, 23 Nov 2026 19:42:43 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "These underrated smart rings are more affordable than the Oura Ring 5",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2320286/underrated-smart-rings-more-affordable-oura-ring-5/",
-      "data_original": "Mon, 23 Nov 2026 19:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google alternative Kagi launches an email service",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative",
-      "data_original": "2026-11-23T19:02:52-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The hacker behind early GTA VI leaks has been sentenced — and released",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/games/1040966/arion-kurtaj-gta-vi-leaks-sentenced-released",
-      "data_original": "2026-11-23T18:25:01-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Ladybird, the first new browser engine in years, is now available to test",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1040872/ladybird-indie-browser-engine-alpha-testing",
-      "data_original": "2026-11-23T17:38:09-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The Apple Watch Series 12 is cheaper than ever ahead of Black Friday",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1034512/apple-watch-series-12-black-friday-deal-sale",
-      "data_original": "2026-11-23T16:36:48-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI data centers throw another wrench into chaotic UN climate talks",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-      "data_original": "2026-11-23T16:09:37-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple renews Ted Lasso for season 5",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/entertainment/1040699/ted-lasso-season-5-apple-tv",
-      "data_original": "2026-11-23T15:56:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "data_original": "Mon, 23 Nov 2026 22:05:50 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-      "data_original": "Mon, 23 Nov 2026 22:02:05 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "data_original": "Mon, 23 Nov 2026 19:14:46 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-      "data_original": "Mon, 23 Nov 2026 17:14:23 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Dutch privacy authority urges consumers not to buy ‘pervert glasses’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/23/dutch-privacy-authority-urges-consumers-not-to-buy-pervert-glasses/",
-      "data_original": "Mon, 23 Nov 2026 15:29:49 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-      "data_original": "Mon, 23 Nov 2026 14:43:03 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How to use AI glasses as a teleprompter",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2319553/how-to-use-ai-glasses-as-teleprompter/",
-      "data_original": "Sun, 22 Nov 2026 23:30:00 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

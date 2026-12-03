@@ -1,7 +1,14 @@
 {
-  "recolhido_em_utc": "2026-12-02T10:44:13.036307+00:00",
+  "recolhido_em_utc": "2026-12-03T10:52:37.296559+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
+    {
+      "titulo_original": "GADGETS tão ABSURDOS que parecem mentira!",
+      "fonte": "Nuno Agonia (YouTube)",
+      "url": "https://www.youtube.com/watch?v=yuSF0UOyMN8",
+      "data_original": "2026-12-02T16:32:07+00:00",
+      "estado": "POR VERIFICAR"
+    },
     {
       "titulo_original": "Estes gadgets estão MUITO à frente do nosso tempo!",
       "fonte": "Nuno Agonia (YouTube)",
@@ -52,10 +59,171 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "Nikon's new flagship Z70 DX camera offers 41MP and 8K 60 fps RAW video",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2334546/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/",
+      "data_original": "Thu, 03 Dec 2026 10:15:29 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Tech giants advise shift to new encryption methods over impending AI threat",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+      "data_original": "Thu, 03 Dec 2026 08:32:47 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "New York wins court order blocking Kalshi for users under 21",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/",
+      "data_original": "Wed, 02 Dec 2026 20:38:48 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Sony has integrated newfangled Walkman tech into its latest external DAC",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2333839/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/",
+      "data_original": "Wed, 02 Dec 2026 18:26:13 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+      "data_original": "Wed, 02 Dec 2026 17:28:50 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta will start penalizing accounts that don't label 'realistic' AI content",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+      "data_original": "Wed, 02 Dec 2026 16:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+      "data_original": "Wed, 02 Dec 2026 14:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "2026 Subaru Trailseeker Review: Everything's better as a wagon",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2333331/2026-subaru-trailseeker-ev-review/",
+      "data_original": "Wed, 02 Dec 2026 13:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+      "data_original": "Wed, 02 Dec 2026 10:44:40 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "Lego is finally letting people buy extra Smart Bricks for $30 each",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
       "data_original": "Wed, 02 Dec 2026 09:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "data_original": "2026-12-03T05:28:30-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+      "data_original": "2026-12-02T17:02:39-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "data_original": "2026-12-02T14:01:43-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "data_original": "Thu, 03 Dec 2026 02:10:36 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "data_original": "Thu, 03 Dec 2026 01:44:59 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "data_original": "Wed, 02 Dec 2026 21:42:03 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Waymo is opening its robotaxi services to teens in 6 more cities",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "data_original": "Wed, 02 Dec 2026 21:41:32 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "data_original": "Wed, 02 Dec 2026 20:46:53 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "data_original": "Wed, 02 Dec 2026 19:29:16 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+      "data_original": "Wed, 02 Dec 2026 18:35:45 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "data_original": "Wed, 02 Dec 2026 17:02:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "data_original": "Wed, 02 Dec 2026 17:00:02 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "data_original": "Wed, 02 Dec 2026 16:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "data_original": "Wed, 02 Dec 2026 14:35:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -532,174 +700,6 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center/",
       "data_original": "Thu, 26 Nov 2026 11:01:32 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-      "data_original": "2026-11-27T18:32:17-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The new iPad Mini is getting its first major discount for Black Friday",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026",
-      "data_original": "2026-11-27T17:30:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "data_original": "Wed, 25 Nov 2026 14:10:18 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "New York state bans AI chatbot toys for kids",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/",
-      "data_original": "Thu, 26 Nov 2026 06:02:48 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "We reviewed these 10 gadgets, and they're now on sale for Black Friday",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2328876/black-friday-2026-deals-on-reviewed-gadgets/",
-      "data_original": "Wed, 25 Nov 2026 23:36:46 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "7 gadgets that'll instantly upgrade your Thanksgiving feast",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2328767/gadgets-instantly-upgrade-thanksgiving-feast/",
-      "data_original": "Wed, 25 Nov 2026 21:41:43 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "State AGs are trying to stop Character.AI from auctioning off users' chat histories",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/",
-      "data_original": "Wed, 25 Nov 2026 20:04:07 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Nothing's Ear (note) is a pair of earbuds with built-in AI notetaking",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking/",
-      "data_original": "Wed, 25 Nov 2026 16:03:17 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
-      "data_original": "2026-11-26T11:38:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Acer Predator Atlas 8 review: Potent performance at a slightly better price",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2326961/acer-predator-atlas-8-review/",
-      "data_original": "Wed, 25 Nov 2026 13:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How to watch every 2026 NFL Thanksgiving game on streaming",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2323102/how-to-watch-every-2026-nfl-thanksgiving-streaming/",
-      "data_original": "Wed, 25 Nov 2026 10:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Change this Roku TV setting to watch movies how they were filmed",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2321254/change-roku-tv-setting-watch-movies-how-filmed/",
-      "data_original": "Wed, 25 Nov 2026 01:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "This helpful Apple Watch feature works seamlessly with Apple CarPlay",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2321253/haptic-navigation-helpful-apple-watch-feature-works-seamlessly-carplay/",
-      "data_original": "Wed, 25 Nov 2026 00:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "You don't have to look at your Apple Watch to get the time",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2321251/apple-watch-tell-time-without-looking-haptic-feedback/",
-      "data_original": "Wed, 25 Nov 2026 00:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Now Google’s Familiar Faces AI feature works on Walmart’s $35 smart home camera too",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras",
-      "data_original": "2026-11-25T19:04:34-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "data_original": "2026-11-25T16:51:26-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "WhatsApp’s new scheduled messages let you choose the right time to send",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1042532/whatsapp-scheduled-messages",
-      "data_original": "2026-11-25T15:31:48-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The loneliest peptide party in New York",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/column/1041761/optimizer-peptide-parties-afterglow",
-      "data_original": "2026-11-25T13:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Tidal is banning AI-generated music entirely",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music-entirely/",
-      "data_original": "Tue, 24 Nov 2026 17:58:04 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Even the best AI agents struggle with everyday life",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "data_original": "Tue, 24 Nov 2026 21:33:29 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "data_original": "Tue, 24 Nov 2026 21:32:38 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-      "data_original": "Tue, 24 Nov 2026 21:19:52 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "data_original": "Tue, 24 Nov 2026 18:30:42 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "UK warns AI-driven cyberattacks are exposing years of weak security",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-      "data_original": "Tue, 24 Nov 2026 18:02:59 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

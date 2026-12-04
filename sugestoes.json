@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-03T10:52:37.296559+00:00",
+  "recolhido_em_utc": "2026-12-04T09:27:04.114222+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -59,6 +59,48 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "Meta won't rule out a phone-like device for Muse AI",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+      "data_original": "Thu, 03 Dec 2026 18:40:11 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/",
+      "data_original": "Thu, 03 Dec 2026 16:49:16 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Snap Specs review: Standalone AR glasses are neat, all the bugs are not",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2334218/snap-specs-review/",
+      "data_original": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Motorola Signature 27 review: Technical superiority",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2334436/motorola-signature-27-review-technical-superiority/",
+      "data_original": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Plaud One review: AI earbuds (almost) done right",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2331559/plaud-one-review/",
+      "data_original": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Character.AI reaches a deal to sell what's left of its brand and business",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+      "data_original": "Thu, 03 Dec 2026 12:31:32 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "Nikon's new flagship Z70 DX camera offers 41MP and 8K 60 fps RAW video",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2334546/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/",
@@ -91,6 +133,55 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
       "data_original": "Wed, 02 Dec 2026 17:28:50 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "data_original": "2026-12-03T19:06:25-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Rumors of the encryption AI apocalypse keep coming",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "data_original": "2026-12-03T17:59:14-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "data_original": "2026-12-03T16:33:10-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "data_original": "2026-12-03T15:22:46-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The most important indicator in AI hasn’t turned red yet",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "data_original": "Thu, 03 Dec 2026 19:59:55 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "data_original": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
+      "data_original": "Thu, 03 Dec 2026 17:25:40 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -609,97 +700,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
       "data_original": "2026-11-28T15:04:57-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-      "data_original": "2026-11-28T14:15:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "data_original": "2026-11-28T11:04:47-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "FCC approves SpaceX plan to put AI data centers in space",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-      "data_original": "Wed, 25 Nov 2026 20:56:44 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "data_original": "Wed, 25 Nov 2026 20:03:27 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "data_original": "Wed, 25 Nov 2026 19:44:24 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "data_original": "Wed, 25 Nov 2026 18:11:46 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "data_original": "Wed, 25 Nov 2026 17:35:58 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "LA school district blocks Google's AI search features",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
-      "data_original": "Fri, 27 Nov 2026 22:00:08 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Samsung is reportedly giving its camera app an AI mode",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2329765/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/",
-      "data_original": "Fri, 27 Nov 2026 20:06:02 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI countersues Apple and accuses it of stealing trade secrets",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
-      "data_original": "Fri, 27 Nov 2026 19:44:38 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/",
-      "data_original": "Thu, 26 Nov 2026 18:09:18 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Man sentenced to 47 months in prison after using AI to impersonate streamer N3on",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2329150/man-sentenced-to-47-month-prison-sentence-after-using-ai-impersonate-streamer/",
-      "data_original": "Thu, 26 Nov 2026 15:50:37 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "SpaceX gets FCC approval to deploy 1 million satellites for its AI orbital data center",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center/",
-      "data_original": "Thu, 26 Nov 2026 11:01:32 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-04T09:27:04.114222+00:00",
+  "recolhido_em_utc": "2026-12-05T09:05:32.940721+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -59,6 +59,34 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "YouTube is cutting off AI music from subscription revenue",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+      "data_original": "Fri, 04 Dec 2026 23:38:51 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Commodore (yes that one) just launched an old-school flip phone and a cellular service plan",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/",
+      "data_original": "Fri, 04 Dec 2026 18:31:49 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/",
+      "data_original": "Fri, 04 Dec 2026 13:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "DoorDash confirms user data was lost in AI-enabled data breach",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+      "data_original": "Fri, 04 Dec 2026 09:20:18 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "Meta won't rule out a phone-like device for Muse AI",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
@@ -98,6 +126,48 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
       "data_original": "Thu, 03 Dec 2026 12:31:32 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "data_original": "2026-12-04T18:32:35-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "data_original": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "data_original": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "data_original": "Fri, 04 Dec 2026 21:02:42 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Data centers and startups face big changes with new permitting bill",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "data_original": "Fri, 04 Dec 2026 14:14:01 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The biggest obstacle to runaway AI is paying for compute",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "data_original": "Fri, 04 Dec 2026 13:00:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -630,76 +700,6 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
       "data_original": "Sun, 29 Nov 2026 15:04:15 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "data_original": "Sat, 28 Nov 2026 17:46:47 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "This new sports app is designed specifically for women’s sports",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "data_original": "Sat, 28 Nov 2026 16:43:39 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "data_original": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How long is a new smart TV actually supposed to last?",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
-      "data_original": "Sun, 29 Nov 2026 00:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Why you should consider using your old phone as a smart home remote",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote/",
-      "data_original": "Sat, 28 Nov 2026 23:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How far can you track a Samsung SmartTag?",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/",
-      "data_original": "Sat, 28 Nov 2026 21:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "6 emergency gadgets you should keep in your car this winter",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2326043/emergency-car-gadgets-winter-essentials/",
-      "data_original": "Sat, 28 Nov 2026 20:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Using your phone to scan a barcode and identify products is surprisingly easy",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2326033/use-phone-scan-barcode-identify-products-surprisingly-easy/",
-      "data_original": "Sat, 28 Nov 2026 20:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-      "data_original": "2026-11-28T16:15:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "People are pissed about Shrek 5’s new look",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-      "data_original": "2026-11-28T15:04:57-05:00",
       "estado": "POR VERIFICAR"
     }
   ],

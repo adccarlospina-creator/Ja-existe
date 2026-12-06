@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-05T09:05:32.940721+00:00",
+  "recolhido_em_utc": "2026-12-06T09:04:36.735231+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -56,6 +56,139 @@
       "fonte": "Nuno Agonia (YouTube)",
       "url": "https://www.youtube.com/watch?v=iYDhhJJUlX8",
       "data_original": "2026-09-28T15:37:19+00:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
+      "data_original": "Sun, 06 Dec 2026 01:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Common problems with Fitbit devices and how to fix them",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
+      "data_original": "Sun, 06 Dec 2026 00:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "10 fun tiny gadgets you've probably never heard of",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
+      "data_original": "Sun, 06 Dec 2026 00:15:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How to resize and annotate an image on Mac Preview",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview/",
+      "data_original": "Sat, 05 Dec 2026 23:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Why the Raspberry Pi 5 now costs three times its launch price",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
+      "data_original": "Sat, 05 Dec 2026 20:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Fortnite launches its ‘next era’ with a new way to play",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "data_original": "2026-12-05T15:33:04-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "data_original": "2026-12-05T14:49:32-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "data_original": "2026-12-05T10:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "A great new app for saving almost anything",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "data_original": "2026-12-05T08:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "data_original": "2026-12-04T18:32:35-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "data_original": "Sat, 05 Dec 2026 20:22:40 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "data_original": "Sat, 05 Dec 2026 18:51:03 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "data_original": "Sat, 05 Dec 2026 17:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "data_original": "Sat, 05 Dec 2026 16:15:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "data_original": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "data_original": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "data_original": "Fri, 04 Dec 2026 21:02:42 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Data centers and startups face big changes with new permitting bill",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "data_original": "Fri, 04 Dec 2026 14:14:01 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The biggest obstacle to runaway AI is paying for compute",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "data_original": "Fri, 04 Dec 2026 13:00:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -126,48 +259,6 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
       "data_original": "Thu, 03 Dec 2026 12:31:32 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "data_original": "2026-12-04T18:32:35-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "data_original": "Sat, 05 Dec 2026 01:29:08 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "data_original": "Sat, 05 Dec 2026 00:14:47 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "data_original": "Fri, 04 Dec 2026 21:02:42 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Data centers and startups face big changes with new permitting bill",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "data_original": "Fri, 04 Dec 2026 14:14:01 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The biggest obstacle to runaway AI is paying for compute",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "data_original": "Fri, 04 Dec 2026 13:00:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -609,97 +700,6 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
       "data_original": "Mon, 30 Nov 2026 22:40:40 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "data_original": "Mon, 30 Nov 2026 21:17:40 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "data_original": "Mon, 30 Nov 2026 20:09:28 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "UK says cyberattack on pensions department was ‘AI-enabled’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-      "data_original": "Mon, 30 Nov 2026 17:28:24 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "data_original": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google backtracks on controversial AI training policy",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "data_original": "Mon, 30 Nov 2026 16:44:41 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "data_original": "Mon, 30 Nov 2026 16:15:45 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "data_original": "Mon, 30 Nov 2026 15:59:45 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-      "data_original": "Mon, 30 Nov 2026 15:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "data_original": "Mon, 30 Nov 2026 15:05:53 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "data_original": "Sun, 29 Nov 2026 21:54:57 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "data_original": "Sun, 29 Nov 2026 21:29:31 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Is the newsletter business slowing down?",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-      "data_original": "Sun, 29 Nov 2026 20:20:12 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The best gadgets to gift the readers in your life this holiday season",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
-      "data_original": "Sun, 29 Nov 2026 15:04:15 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

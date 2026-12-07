@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-06T09:04:36.735231+00:00",
+  "recolhido_em_utc": "2026-12-07T09:40:30.164700+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -59,38 +59,45 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+      "titulo_original": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
-      "data_original": "Sun, 06 Dec 2026 01:30:00 +0000",
+      "url": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
+      "data_original": "Mon, 07 Dec 2026 00:30:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Common problems with Fitbit devices and how to fix them",
+      "titulo_original": "4 under-the-radar Samsung Galaxy Watch features you might want to try",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
-      "data_original": "Sun, 06 Dec 2026 00:45:00 +0000",
+      "url": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
+      "data_original": "Sun, 06 Dec 2026 23:45:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "10 fun tiny gadgets you've probably never heard of",
+      "titulo_original": "How Google Maps uses AI to forecast traffic",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
-      "data_original": "Sun, 06 Dec 2026 00:15:00 +0000",
+      "url": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
+      "data_original": "Sun, 06 Dec 2026 21:15:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "How to resize and annotate an image on Mac Preview",
+      "titulo_original": "The downsides of switching from Fitbit to Apple Watch",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview/",
-      "data_original": "Sat, 05 Dec 2026 23:45:00 +0000",
+      "url": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
+      "data_original": "Sun, 06 Dec 2026 21:00:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Why the Raspberry Pi 5 now costs three times its launch price",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
-      "data_original": "Sat, 05 Dec 2026 20:45:00 +0000",
+      "titulo_original": "Apple could build an App Store for AI agents",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "data_original": "2026-12-06T14:11:59-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "YouTube is demonetizing AI music",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "data_original": "2026-12-06T11:21:15-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -101,31 +108,31 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "data_original": "2026-12-05T14:49:32-05:00",
+      "titulo_original": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "data_original": "Sun, 06 Dec 2026 21:42:49 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "data_original": "2026-12-05T10:00:00-05:00",
+      "titulo_original": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "data_original": "Sun, 06 Dec 2026 20:29:22 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "A great new app for saving almost anything",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-      "data_original": "2026-12-05T08:00:00-05:00",
+      "titulo_original": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "data_original": "Sun, 06 Dec 2026 17:05:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "data_original": "2026-12-04T18:32:35-05:00",
+      "titulo_original": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "data_original": "Sun, 06 Dec 2026 16:32:36 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -175,6 +182,69 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "data_original": "Fri, 04 Dec 2026 21:02:42 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
+      "data_original": "Sun, 06 Dec 2026 01:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Common problems with Fitbit devices and how to fix them",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
+      "data_original": "Sun, 06 Dec 2026 00:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "10 fun tiny gadgets you've probably never heard of",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
+      "data_original": "Sun, 06 Dec 2026 00:15:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How to resize and annotate an image on Mac Preview",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview/",
+      "data_original": "Sat, 05 Dec 2026 23:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Why the Raspberry Pi 5 now costs three times its launch price",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
+      "data_original": "Sat, 05 Dec 2026 20:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "data_original": "2026-12-05T14:49:32-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "data_original": "2026-12-05T10:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "A great new app for saving almost anything",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "data_original": "2026-12-05T08:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "data_original": "2026-12-04T18:32:35-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -630,76 +700,6 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
       "data_original": "Tue, 01 Dec 2026 10:37:21 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple Calendar users are getting two new features with iOS 27.3",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
-      "data_original": "Mon, 30 Nov 2026 21:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google is adding a new way to opt out of its AI training programs",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
-      "data_original": "Mon, 30 Nov 2026 20:57:05 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Fraimic review: A compelling AI art frame that doesn't need a subscription",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
-      "data_original": "Mon, 30 Nov 2026 19:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Five useful features you will only find on Apple devices",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2328000/apple-devices-exclusive-features/",
-      "data_original": "Mon, 30 Nov 2026 19:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
-      "data_original": "2026-11-30T19:44:30-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic says its AI hasn’t broken current encryption standards",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "data_original": "2026-11-30T18:06:28-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "data_original": "Tue, 01 Dec 2026 08:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "data_original": "Tue, 01 Dec 2026 08:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Eight Sleep offers free replacements after update disables some of its older devices",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
-      "data_original": "Tue, 01 Dec 2026 06:54:40 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Nine European gadgets worth gifting this holiday season",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
-      "data_original": "Mon, 30 Nov 2026 22:40:40 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

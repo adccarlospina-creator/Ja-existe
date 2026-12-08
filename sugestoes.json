@@ -1,7 +1,14 @@
 {
-  "recolhido_em_utc": "2026-12-07T09:40:30.164700+00:00",
+  "recolhido_em_utc": "2026-12-08T09:25:07.585398+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
+    {
+      "titulo_original": "OS GADGETS MAIS ESTRANHOS QUE VAIS QUERER TER EM CASA!",
+      "fonte": "Nuno Agonia (YouTube)",
+      "url": "https://www.youtube.com/watch?v=CXubhY8uhNw",
+      "data_original": "2026-12-07T16:01:26+00:00",
+      "estado": "POR VERIFICAR"
+    },
     {
       "titulo_original": "GADGETS tão ABSURDOS que parecem mentira!",
       "fonte": "Nuno Agonia (YouTube)",
@@ -59,6 +66,90 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "California bill would place third-party safety auditors in major AI companies",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+      "data_original": "Mon, 07 Dec 2026 23:53:28 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "5 handy gadgets you'll want to carry with your laptop",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2335438/handy-gadgets-to-carry-with-laptop/",
+      "data_original": "Mon, 07 Dec 2026 23:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "data_original": "2026-12-07T18:46:01-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "data_original": "Mon, 07 Dec 2026 21:23:35 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Suno wants to redefine what counts as AI-generated music with new label",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "data_original": "Mon, 07 Dec 2026 20:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      "data_original": "Mon, 07 Dec 2026 18:39:09 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "data_original": "Mon, 07 Dec 2026 15:47:33 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The New York Times is acquiring Letterboxd for $330M",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+      "data_original": "Mon, 07 Dec 2026 14:35:25 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "LG’s battery business resumes partial production after cyberattack",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+      "data_original": "Mon, 07 Dec 2026 14:18:44 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Cohere updates its open source transcription model, launches a nano version",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "data_original": "Mon, 07 Dec 2026 14:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "data_original": "Sun, 06 Dec 2026 21:42:49 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "data_original": "Sun, 06 Dec 2026 20:29:22 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
@@ -105,20 +196,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
       "data_original": "2026-12-05T15:33:04-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "data_original": "Sun, 06 Dec 2026 21:42:49 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "data_original": "Sun, 06 Dec 2026 20:29:22 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -623,83 +700,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
       "data_original": "2026-12-01T15:18:03-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-      "data_original": "Wed, 02 Dec 2026 07:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "You can now use Claude by talking to your Apple Watch",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "data_original": "Tue, 01 Dec 2026 23:25:16 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "data_original": "Tue, 01 Dec 2026 21:31:12 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "data_original": "Tue, 01 Dec 2026 21:21:29 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "There’s a lot of open-source robotics data all of a sudden",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "data_original": "Tue, 01 Dec 2026 20:50:04 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI data startup Eon raises $250M at $7B valuation",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-      "data_original": "Tue, 01 Dec 2026 19:38:52 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "data_original": "Tue, 01 Dec 2026 18:59:25 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "data_original": "Tue, 01 Dec 2026 17:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-      "data_original": "Tue, 01 Dec 2026 17:15:52 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Canada may take some public services offline following AI-powered hacks on government departments",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
-      "data_original": "Tue, 01 Dec 2026 15:18:24 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple claims in court filing that OpenAI stole 481 trade secrets",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
-      "data_original": "Tue, 01 Dec 2026 10:37:21 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

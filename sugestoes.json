@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-08T09:25:07.585398+00:00",
+  "recolhido_em_utc": "2026-12-09T10:06:20.810512+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -63,6 +63,132 @@
       "fonte": "Nuno Agonia (YouTube)",
       "url": "https://www.youtube.com/watch?v=iYDhhJJUlX8",
       "data_original": "2026-09-28T15:37:19+00:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Why your Roku device keeps losing its Wi-Fi connection",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2335606/roku-device-wifi-disconnecting-5ghz-fixes/",
+      "data_original": "Tue, 08 Dec 2026 23:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Which Android smart watch is the closest counterpart to the Apple Watch Series 12?",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2335604/which-android-smartwatch-equivalent-to-apple-watch-series-12/",
+      "data_original": "Tue, 08 Dec 2026 23:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Rode just launched its first-ever wireless headphones",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2339936/rode-just-launched-its-first-ever-wireless-headphones/",
+      "data_original": "Tue, 08 Dec 2026 19:54:59 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Apple’s robot HomeView may launch next year",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "data_original": "2026-12-08T16:25:51-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Brand-new PS5 games can ship on disc in 2028",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "data_original": "2026-12-08T15:34:50-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "A data center trade group set new standards for companies",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "data_original": "2026-12-08T13:46:52-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "data_original": "2026-12-08T13:21:20-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "data_original": "Tue, 08 Dec 2026 23:06:51 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "data_original": "Tue, 08 Dec 2026 22:54:27 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "data_original": "Tue, 08 Dec 2026 20:32:13 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "data_original": "Tue, 08 Dec 2026 18:04:02 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "data_original": "Tue, 08 Dec 2026 18:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+      "data_original": "Tue, 08 Dec 2026 18:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "data_original": "Tue, 08 Dec 2026 16:41:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "data_original": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Nori launches an AI agent to help families manage their everyday lives",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "data_original": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Roblox brings its AI game-creation tool Build to the US",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "data_original": "Tue, 08 Dec 2026 15:41:08 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "data_original": "Tue, 08 Dec 2026 15:01:22 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -574,132 +700,6 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
       "data_original": "Wed, 02 Dec 2026 21:41:32 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "data_original": "Wed, 02 Dec 2026 20:46:53 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "data_original": "Wed, 02 Dec 2026 19:29:16 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-      "data_original": "Wed, 02 Dec 2026 18:35:45 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "data_original": "Wed, 02 Dec 2026 17:02:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Android’s new voice broadcasting feature could make noisy places more accessible",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
-      "data_original": "Wed, 02 Dec 2026 17:00:02 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "data_original": "Wed, 02 Dec 2026 16:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "data_original": "Wed, 02 Dec 2026 14:35:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The accuracy of Fitbit, Apple Watch and other sleep trackers might surprise you",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study/",
-      "data_original": "Wed, 02 Dec 2026 00:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google's push for AI in schools sparks class action suit from parents",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
-      "data_original": "Tue, 01 Dec 2026 21:25:31 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "3 unexpected devices you can run off a 10,000mAh power bank",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2329592/unexpected-devices-run-off-10000-mah-power-bank/",
-      "data_original": "Tue, 01 Dec 2026 21:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/",
-      "data_original": "Tue, 01 Dec 2026 19:37:44 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "December's Android Drop brings Tap to Share and ASL transcription to more devices",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/",
-      "data_original": "Tue, 01 Dec 2026 19:08:38 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "What is Smart Stack on your Apple Watch and how should you use it?",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2329297/apple-watch-smart-stack-how-use-explained/",
-      "data_original": "Tue, 01 Dec 2026 17:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Breville Spiral Luxe review: A pricey pour-over machine that needs fine-tuning",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2332178/breville-spiral-luxe-review/",
-      "data_original": "Tue, 01 Dec 2026 17:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
-      "data_original": "2026-12-02T05:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google will allow you to opt out of AI training without losing your search history",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "data_original": "2026-12-01T17:15:33-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "data_original": "2026-12-01T15:45:10-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta is launching a new app to help you find local events",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-      "data_original": "2026-12-01T15:18:03-05:00",
       "estado": "POR VERIFICAR"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-10T10:16:34.398126+00:00",
+  "recolhido_em_utc": "2026-12-11T10:00:01.772814+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -66,6 +66,41 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/",
+      "data_original": "Thu, 10 Dec 2026 21:23:25 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Adobe announces integration with Meta's Muse AI agent",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
+      "data_original": "Thu, 10 Dec 2026 19:45:22 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "5 handy car gadgets that are just as useful in your home",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2342105/handy-car-gadgets-for-home-use/",
+      "data_original": "Thu, 10 Dec 2026 17:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "8 of the best gadget stocking stuffers under $25 that are actually worth giving",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2342257/best-gadget-stocking-stuffers-under-25-dollars-worth-giving/",
+      "data_original": "Thu, 10 Dec 2026 16:57:45 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+      "data_original": "Thu, 10 Dec 2026 14:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "Missouri senator proposes a one-year moratorium on AI data center construction",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
@@ -77,6 +112,97 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
       "data_original": "Wed, 09 Dec 2026 21:08:46 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The next BioShock is a new shooter called Memento Mori",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+      "data_original": "2026-12-10T20:29:29-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The Game Awards 2026: All the biggest news and trailers",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+      "data_original": "2026-12-10T19:30:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "data_original": "2026-12-10T16:59:56-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "data_original": "2026-12-10T16:28:16-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "data_original": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "It shouldn’t be this easy to launch an online smear campaign",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "data_original": "Thu, 10 Dec 2026 23:08:36 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google engineer resigns over ‘reckless pace of AI development’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "data_original": "Thu, 10 Dec 2026 21:14:59 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "data_original": "Thu, 10 Dec 2026 21:09:57 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Gemini in Chrome can now automatically apply saved AI skills",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "data_original": "Thu, 10 Dec 2026 18:49:39 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Instinct brings its AI agent to Google Messages with RCS support",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "data_original": "Thu, 10 Dec 2026 16:39:55 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta adds paid plan to Edits with more storage and higher AI limits",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      "data_original": "Thu, 10 Dec 2026 16:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "data_original": "Thu, 10 Dec 2026 15:20:13 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "data_original": "Thu, 10 Dec 2026 14:00:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -574,132 +700,6 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
       "data_original": "Sun, 06 Dec 2026 00:15:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How to resize and annotate an image on Mac Preview",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview/",
-      "data_original": "Sat, 05 Dec 2026 23:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Why the Raspberry Pi 5 now costs three times its launch price",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
-      "data_original": "Sat, 05 Dec 2026 20:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "data_original": "2026-12-05T14:49:32-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "data_original": "2026-12-05T10:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "A great new app for saving almost anything",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-      "data_original": "2026-12-05T08:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "data_original": "2026-12-04T18:32:35-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Data centers and startups face big changes with new permitting bill",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "data_original": "Fri, 04 Dec 2026 14:14:01 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The biggest obstacle to runaway AI is paying for compute",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "data_original": "Fri, 04 Dec 2026 13:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "YouTube is cutting off AI music from subscription revenue",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
-      "data_original": "Fri, 04 Dec 2026 23:38:51 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Commodore (yes that one) just launched an old-school flip phone and a cellular service plan",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/",
-      "data_original": "Fri, 04 Dec 2026 18:31:49 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/",
-      "data_original": "Fri, 04 Dec 2026 13:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "DoorDash confirms user data was lost in AI-enabled data breach",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
-      "data_original": "Fri, 04 Dec 2026 09:20:18 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta won't rule out a phone-like device for Muse AI",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
-      "data_original": "Thu, 03 Dec 2026 18:40:11 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/",
-      "data_original": "Thu, 03 Dec 2026 16:49:16 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Snap Specs review: Standalone AR glasses are neat, all the bugs are not",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2334218/snap-specs-review/",
-      "data_original": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Motorola Signature 27 review: Technical superiority",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2334436/motorola-signature-27-review-technical-superiority/",
-      "data_original": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Plaud One review: AI earbuds (almost) done right",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2331559/plaud-one-review/",
-      "data_original": "Thu, 03 Dec 2026 14:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Character.AI reaches a deal to sell what's left of its brand and business",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
-      "data_original": "Thu, 03 Dec 2026 12:31:32 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

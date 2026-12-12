@@ -1,7 +1,14 @@
 {
-  "recolhido_em_utc": "2026-12-11T10:00:01.772814+00:00",
+  "recolhido_em_utc": "2026-12-12T09:37:31.027056+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
+    {
+      "titulo_original": "O MELHOR SMARTPHONE DE 2026? E não só…",
+      "fonte": "Nuno Agonia (YouTube)",
+      "url": "https://www.youtube.com/watch?v=O2YOGn4t_A8",
+      "data_original": "2026-12-11T17:37:19+00:00",
+      "estado": "POR VERIFICAR"
+    },
     {
       "titulo_original": "OS GADGETS MAIS ESTRANHOS QUE VAIS QUERER TER EM CASA!",
       "fonte": "Nuno Agonia (YouTube)",
@@ -66,6 +73,34 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
+      "data_original": "Fri, 11 Dec 2026 21:50:15 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "10 white elephant gadget gifts under $50 that are too good not to steal",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal/",
+      "data_original": "Fri, 11 Dec 2026 21:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Phones, cars, cookers and more: How Xiaomi can make so many different products",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2342113/how-xiaomi-can-make-different-products-phones-cars-cookers/",
+      "data_original": "Fri, 11 Dec 2026 17:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Boox Palma 3 review: A snappy smartphone-sized ereader with Android versatility",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2343173/boox-palma-3-review/",
+      "data_original": "Fri, 11 Dec 2026 13:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/",
@@ -77,6 +112,90 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
       "data_original": "Thu, 10 Dec 2026 19:45:22 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Matic is making a robot with arms",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "data_original": "2026-12-11T15:46:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Amazon’s newest Kindles just received their first big discount",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+      "data_original": "2026-12-11T14:05:53-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "data_original": "2026-12-11T14:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "This is Microsoft’s new Windows 11 wallpaper",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "data_original": "2026-12-11T13:10:38-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "data_original": "Sat, 12 Dec 2026 00:11:21 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "data_original": "Fri, 11 Dec 2026 18:35:40 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "data_original": "Fri, 11 Dec 2026 16:05:06 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "data_original": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "It shouldn’t be this easy to launch an online smear campaign",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "data_original": "Thu, 10 Dec 2026 23:08:36 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google engineer resigns over ‘reckless pace of AI development’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "data_original": "Thu, 10 Dec 2026 21:14:59 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "data_original": "Thu, 10 Dec 2026 21:09:57 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Gemini in Chrome can now automatically apply saved AI skills",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "data_original": "Thu, 10 Dec 2026 18:49:39 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -140,41 +259,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
       "data_original": "2026-12-10T16:28:16-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "data_original": "Fri, 11 Dec 2026 07:41:20 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "It shouldn’t be this easy to launch an online smear campaign",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-      "data_original": "Thu, 10 Dec 2026 23:08:36 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google engineer resigns over ‘reckless pace of AI development’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "data_original": "Thu, 10 Dec 2026 21:14:59 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-      "data_original": "Thu, 10 Dec 2026 21:09:57 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Gemini in Chrome can now automatically apply saved AI skills",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "data_original": "Thu, 10 Dec 2026 18:49:39 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -616,90 +700,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
       "data_original": "2026-12-05T15:33:04-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-      "data_original": "Sun, 06 Dec 2026 17:05:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "data_original": "Sun, 06 Dec 2026 16:32:36 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "data_original": "Sat, 05 Dec 2026 20:22:40 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "data_original": "Sat, 05 Dec 2026 18:51:03 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-      "data_original": "Sat, 05 Dec 2026 17:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "data_original": "Sat, 05 Dec 2026 16:15:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "data_original": "Sat, 05 Dec 2026 01:29:08 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "data_original": "Sat, 05 Dec 2026 00:14:47 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "data_original": "Fri, 04 Dec 2026 21:02:42 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
-      "data_original": "Sun, 06 Dec 2026 01:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Common problems with Fitbit devices and how to fix them",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
-      "data_original": "Sun, 06 Dec 2026 00:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "10 fun tiny gadgets you've probably never heard of",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
-      "data_original": "Sun, 06 Dec 2026 00:15:00 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

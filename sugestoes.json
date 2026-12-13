@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-12T09:37:31.027056+00:00",
+  "recolhido_em_utc": "2026-12-13T09:54:52.472088+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -73,6 +73,132 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "4 things you need to know before buying a drone",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2338746/things-to-know-before-buying-drone/",
+      "data_original": "Sun, 13 Dec 2026 00:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How to recognize and stop spam Calendar invites on your Apple devices",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/",
+      "data_original": "Sat, 12 Dec 2026 22:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Are your smart home devices increasing your electric bill?",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2338408/do-smart-home-devices-raise-electric-bill/",
+      "data_original": "Sat, 12 Dec 2026 21:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "3 smart home speaker alternatives if Amazon isn't your cup of tea",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
+      "data_original": "Sat, 12 Dec 2026 19:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Researchers derailed AI cyberattacks with video games",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "data_original": "2026-12-12T14:13:02-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "data_original": "2026-12-12T13:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI’s new water and power numbers are missing the big picture",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "data_original": "2026-12-12T12:24:57-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI fan films have none of their low-budget predecessors’ human charm",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "data_original": "2026-12-12T07:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "data_original": "Sat, 12 Dec 2026 18:06:17 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "data_original": "Sat, 12 Dec 2026 18:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI reportedly sees major revenue slowdown",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "data_original": "Sat, 12 Dec 2026 17:27:55 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The best apps for tracking your reading and discovering new books",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+      "data_original": "Sat, 12 Dec 2026 16:35:55 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+      "data_original": "Sat, 12 Dec 2026 16:12:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "data_original": "Sat, 12 Dec 2026 00:11:21 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "data_original": "Fri, 11 Dec 2026 18:35:40 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "data_original": "Fri, 11 Dec 2026 16:05:06 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "data_original": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "It shouldn’t be this easy to launch an online smear campaign",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "data_original": "Thu, 10 Dec 2026 23:08:36 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
@@ -140,41 +266,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
       "data_original": "2026-12-11T13:10:38-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "data_original": "Sat, 12 Dec 2026 00:11:21 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "data_original": "Fri, 11 Dec 2026 18:35:40 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "data_original": "Fri, 11 Dec 2026 16:05:06 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "data_original": "Fri, 11 Dec 2026 07:41:20 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "It shouldn’t be this easy to launch an online smear campaign",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-      "data_original": "Thu, 10 Dec 2026 23:08:36 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -609,97 +700,6 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
       "data_original": "Mon, 07 Dec 2026 18:39:09 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "data_original": "Mon, 07 Dec 2026 15:47:33 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The New York Times is acquiring Letterboxd for $330M",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-      "data_original": "Mon, 07 Dec 2026 14:35:25 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "LG’s battery business resumes partial production after cyberattack",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-      "data_original": "Mon, 07 Dec 2026 14:18:44 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Cohere updates its open source transcription model, launches a nano version",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "data_original": "Mon, 07 Dec 2026 14:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "data_original": "Sun, 06 Dec 2026 21:42:49 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "data_original": "Sun, 06 Dec 2026 20:29:22 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
-      "data_original": "Mon, 07 Dec 2026 00:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "4 under-the-radar Samsung Galaxy Watch features you might want to try",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
-      "data_original": "Sun, 06 Dec 2026 23:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How Google Maps uses AI to forecast traffic",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
-      "data_original": "Sun, 06 Dec 2026 21:15:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The downsides of switching from Fitbit to Apple Watch",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
-      "data_original": "Sun, 06 Dec 2026 21:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple could build an App Store for AI agents",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "data_original": "2026-12-06T14:11:59-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "YouTube is demonetizing AI music",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "data_original": "2026-12-06T11:21:15-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Fortnite launches its ‘next era’ with a new way to play",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "data_original": "2026-12-05T15:33:04-05:00",
       "estado": "POR VERIFICAR"
     }
   ],

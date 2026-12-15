@@ -1,7 +1,175 @@
 {
-  "recolhido_em_utc": "2026-12-13T09:54:52.472088+00:00",
+  "recolhido_em_utc": "2026-12-15T05:09:55.642374+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
+    {
+      "titulo_original": "Apple's Siri AI is now on HomePod mini 2",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+      "data_original": "Tue, 15 Dec 2026 03:53:29 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "UK orders Meta to open WhatsApp to third-party AI agents",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+      "data_original": "Tue, 15 Dec 2026 02:44:35 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
+      "data_original": "Tue, 15 Dec 2026 01:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Claude can build widgets for iOS and Android devices",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+      "data_original": "Mon, 14 Dec 2026 21:21:53 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
+      "data_original": "Mon, 14 Dec 2026 20:55:53 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+      "data_original": "Mon, 14 Dec 2026 19:51:45 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+      "data_original": "Mon, 14 Dec 2026 18:52:47 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Kodiak launches daily driverless freight runs in Texas",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "data_original": "2026-12-14T17:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "data_original": "2026-12-14T14:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Apple’s iOS 27.3 update expands Siri AI",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "data_original": "2026-12-14T13:32:19-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "data_original": "2026-12-14T12:37:01-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Gemini AI is getting a Muse-like agentic makeover",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "data_original": "2026-12-14T12:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "data_original": "Tue, 15 Dec 2026 00:46:47 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "data_original": "Mon, 14 Dec 2026 23:13:28 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "data_original": "Mon, 14 Dec 2026 19:38:11 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "data_original": "Mon, 14 Dec 2026 19:13:47 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "data_original": "Mon, 14 Dec 2026 17:49:03 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "data_original": "Mon, 14 Dec 2026 17:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google’s new Gemini agent takes on Muse and Instinct",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "data_original": "Mon, 14 Dec 2026 17:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Vay is bringing its remotely driven cars to robotaxi country",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+      "data_original": "Mon, 14 Dec 2026 16:42:43 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "data_original": "Mon, 14 Dec 2026 16:38:52 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "data_original": "Sun, 13 Dec 2026 21:51:05 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The best apps to make new friends right now",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "data_original": "Sun, 13 Dec 2026 20:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Claude users’ biggest request is AI safety",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "data_original": "Sun, 13 Dec 2026 19:33:17 +0000",
+      "estado": "POR VERIFICAR"
+    },
     {
       "titulo_original": "O MELHOR SMARTPHONE DE 2026? E não só…",
       "fonte": "Nuno Agonia (YouTube)",
@@ -533,175 +701,9 @@
       "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
       "data_original": "Wed, 09 Dec 2026 15:25:26 +0000",
       "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "data_original": "Wed, 09 Dec 2026 14:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Which Android smart watch is the closest counterpart to the Apple Watch Series 12?",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2335604/which-android-smartwatch-equivalent-to-apple-watch-series-12/",
-      "data_original": "Tue, 08 Dec 2026 23:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Rode just launched its first-ever wireless headphones",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2339936/rode-just-launched-its-first-ever-wireless-headphones/",
-      "data_original": "Tue, 08 Dec 2026 19:54:59 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple’s robot HomeView may launch next year",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-      "data_original": "2026-12-08T16:25:51-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Brand-new PS5 games can ship on disc in 2028",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
-      "data_original": "2026-12-08T15:34:50-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "A data center trade group set new standards for companies",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-      "data_original": "2026-12-08T13:46:52-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "data_original": "2026-12-08T13:21:20-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "data_original": "Tue, 08 Dec 2026 23:06:51 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "data_original": "Tue, 08 Dec 2026 22:54:27 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "data_original": "Tue, 08 Dec 2026 20:32:13 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "data_original": "Tue, 08 Dec 2026 18:04:02 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "data_original": "Tue, 08 Dec 2026 18:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-      "data_original": "Tue, 08 Dec 2026 18:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-      "data_original": "Tue, 08 Dec 2026 16:41:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-      "data_original": "Tue, 08 Dec 2026 16:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Nori launches an AI agent to help families manage their everyday lives",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "data_original": "Tue, 08 Dec 2026 16:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Roblox brings its AI game-creation tool Build to the US",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "data_original": "Tue, 08 Dec 2026 15:41:08 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "data_original": "Tue, 08 Dec 2026 15:01:22 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "California bill would place third-party safety auditors in major AI companies",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
-      "data_original": "Mon, 07 Dec 2026 23:53:28 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "5 handy gadgets you'll want to carry with your laptop",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2335438/handy-gadgets-to-carry-with-laptop/",
-      "data_original": "Mon, 07 Dec 2026 23:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Here are the first photos from NASA’s new Roman Space Telescope",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-      "data_original": "2026-12-07T18:46:01-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "data_original": "Mon, 07 Dec 2026 21:23:35 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Suno wants to redefine what counts as AI-generated music with new label",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "data_original": "Mon, 07 Dec 2026 20:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-      "data_original": "Mon, 07 Dec 2026 18:39:09 +0000",
-      "estado": "POR VERIFICAR"
     }
   ],
-  "erros": []
+  "erros": [
+    "Nuno Agonia (YouTube): HTTPError: HTTP Error 503: Service Unavailable"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-16T03:44:32.990954+00:00",
+  "recolhido_em_utc": "2026-12-16T18:57:03.991647+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -73,6 +73,41 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+      "data_original": "Wed, 16 Dec 2026 18:06:54 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
+      "data_original": "Wed, 16 Dec 2026 17:10:53 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How to turn off Windows 11 Smart App Control",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/",
+      "data_original": "Wed, 16 Dec 2026 15:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
+      "data_original": "Wed, 16 Dec 2026 13:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Trettitre Retro Ambient Audio System review: A compact, stylish hub for all your physical music",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/",
+      "data_original": "Wed, 16 Dec 2026 12:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "Motorola plans foldable phone launch on January 6 at CES 2027",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
@@ -84,6 +119,118 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
       "data_original": "Tue, 15 Dec 2026 19:30:36 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "I tested several cases for the Switch 2 and these are the best",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "data_original": "2026-12-16T13:31:40-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "You can talk to Muse on Meta’s AI smart glasses now",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "data_original": "2026-12-16T13:30:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google scraps plan to force schools to allow AI summaries to use search",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "data_original": "2026-12-16T13:20:59-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI thinks AI agents need to get simpler",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "data_original": "2026-12-16T11:33:19-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
+      "data_original": "2026-12-16T11:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Photoshop and Lightroom will let you disable generative AI",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "data_original": "2026-12-16T10:45:27-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "data_original": "Wed, 16 Dec 2026 17:39:53 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+      "data_original": "Wed, 16 Dec 2026 15:43:42 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Orange Collective has a new playbook for AI-native venture capital",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+      "data_original": "Wed, 16 Dec 2026 15:15:05 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "data_original": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      "data_original": "Wed, 16 Dec 2026 00:28:40 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "data_original": "Tue, 15 Dec 2026 23:48:41 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "data_original": "Tue, 15 Dec 2026 23:35:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "A new kind of cyberattack is targeting coding agents",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "data_original": "Tue, 15 Dec 2026 20:49:47 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Will a cuter robot get physical AI into homes faster?",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "data_original": "Tue, 15 Dec 2026 20:28:45 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI agents are running into a busywork problem",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "data_original": "Tue, 15 Dec 2026 19:48:51 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -154,48 +301,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
       "data_original": "2026-12-15T13:46:25-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-      "data_original": "Wed, 16 Dec 2026 00:28:40 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "data_original": "Tue, 15 Dec 2026 23:48:41 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "data_original": "Tue, 15 Dec 2026 23:35:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "A new kind of cyberattack is targeting coding agents",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "data_original": "Tue, 15 Dec 2026 20:49:47 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Will a cuter robot get physical AI into homes faster?",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "data_original": "Tue, 15 Dec 2026 20:28:45 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI agents are running into a busywork problem",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "data_original": "Tue, 15 Dec 2026 19:48:51 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -595,111 +700,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
       "data_original": "2026-12-11T13:10:38-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google engineer resigns over ‘reckless pace of AI development’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "data_original": "Thu, 10 Dec 2026 21:14:59 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-      "data_original": "Thu, 10 Dec 2026 21:09:57 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Gemini in Chrome can now automatically apply saved AI skills",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "data_original": "Thu, 10 Dec 2026 18:49:39 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "5 handy car gadgets that are just as useful in your home",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2342105/handy-car-gadgets-for-home-use/",
-      "data_original": "Thu, 10 Dec 2026 17:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "8 of the best gadget stocking stuffers under $25 that are actually worth giving",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2342257/best-gadget-stocking-stuffers-under-25-dollars-worth-giving/",
-      "data_original": "Thu, 10 Dec 2026 16:57:45 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
-      "data_original": "Thu, 10 Dec 2026 14:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Missouri senator proposes a one-year moratorium on AI data center construction",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
-      "data_original": "Wed, 09 Dec 2026 23:21:50 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
-      "data_original": "Wed, 09 Dec 2026 21:08:46 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The next BioShock is a new shooter called Memento Mori",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-      "data_original": "2026-12-10T20:29:29-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The Game Awards 2026: All the biggest news and trailers",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-      "data_original": "2026-12-10T19:30:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "data_original": "2026-12-10T16:59:56-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "data_original": "2026-12-10T16:28:16-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Instinct brings its AI agent to Google Messages with RCS support",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "data_original": "Thu, 10 Dec 2026 16:39:55 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta adds paid plan to Edits with more storage and higher AI limits",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-      "data_original": "Thu, 10 Dec 2026 16:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "data_original": "Thu, 10 Dec 2026 15:20:13 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

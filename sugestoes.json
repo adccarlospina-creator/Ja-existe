@@ -1,7 +1,14 @@
 {
-  "recolhido_em_utc": "2026-12-18T15:01:46.318817+00:00",
+  "recolhido_em_utc": "2026-12-19T14:12:13.556987+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
+    {
+      "titulo_original": "O FUTURO está aqui...",
+      "fonte": "Nuno Agonia (YouTube)",
+      "url": "https://www.youtube.com/watch?v=LfLyI-B8r6s",
+      "data_original": "2026-12-18T18:29:56+00:00",
+      "estado": "POR VERIFICAR"
+    },
     {
       "titulo_original": "O MELHOR SMARTPHONE DE 2026? E não só…",
       "fonte": "Nuno Agonia (YouTube)",
@@ -66,6 +73,90 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
+      "data_original": "Fri, 18 Dec 2026 22:49:55 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
+      "data_original": "Fri, 18 Dec 2026 20:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Of course AI can’t make GTA VI",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "data_original": "2026-12-19T09:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "data_original": "2026-12-18T17:37:33-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "data_original": "2026-12-18T14:01:12-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "data_original": "Fri, 18 Dec 2026 23:43:27 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "data_original": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "data_original": "Fri, 18 Dec 2026 20:48:26 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI adds live video chat to ChatGPT",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "data_original": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Thinking Machines launches its real-time AI model in limited preview",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "data_original": "Fri, 18 Dec 2026 01:32:25 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "data_original": "Thu, 17 Dec 2026 22:55:45 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Mistral takes aim at China’s open AI dominance with 2 new models",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "data_original": "Thu, 17 Dec 2026 18:29:37 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "Gadgets de 50€ que vais MESMO querer ter!",
       "fonte": "Nuno Agonia (YouTube)",
       "url": "https://www.youtube.com/watch?v=iYDhhJJUlX8",
@@ -119,27 +210,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "data_original": "2026-12-17T21:01:55-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Thinking Machines launches its real-time AI model in limited preview",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "data_original": "Fri, 18 Dec 2026 01:32:25 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "data_original": "Thu, 17 Dec 2026 22:55:45 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Mistral takes aim at China’s open AI dominance with two new models",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "data_original": "Thu, 17 Dec 2026 18:29:37 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -630,76 +700,6 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
       "data_original": "Mon, 14 Dec 2026 21:21:53 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
-      "data_original": "Mon, 14 Dec 2026 20:55:53 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
-      "data_original": "Mon, 14 Dec 2026 19:51:45 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google is taking a page from the Muse playbook with its new Gemini Agent",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
-      "data_original": "Mon, 14 Dec 2026 18:52:47 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Kodiak launches daily driverless freight runs in Texas",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "data_original": "2026-12-14T17:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "data_original": "2026-12-14T14:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple’s iOS 27.3 update expands Siri AI",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "data_original": "2026-12-14T13:32:19-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "data_original": "2026-12-14T12:37:01-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Gemini AI is getting a Muse-like agentic makeover",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "data_original": "2026-12-14T12:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "data_original": "Tue, 15 Dec 2026 00:46:47 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-      "data_original": "Mon, 14 Dec 2026 23:13:28 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

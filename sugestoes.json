@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-19T14:12:13.556987+00:00",
+  "recolhido_em_utc": "2026-12-20T14:33:15.559688+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -73,17 +73,38 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+      "titulo_original": "9 cool Googlebook tricks new owners should know",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
-      "data_original": "Fri, 18 Dec 2026 22:49:55 +0000",
+      "url": "https://www.engadget.com/2345374/googlebook-tricks-new-owners-should-know/",
+      "data_original": "Sun, 20 Dec 2026 13:30:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
+      "titulo_original": "How AI solved a 200-year-old art mystery in less than 30 minutes",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
-      "data_original": "Fri, 18 Dec 2026 20:30:00 +0000",
+      "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
+      "data_original": "Sat, 19 Dec 2026 22:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
+      "data_original": "Sat, 19 Dec 2026 21:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "data_original": "2026-12-20T06:59:15-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The year AI got better, and the backlash got worse",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "data_original": "2026-12-19T10:00:00-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -94,17 +115,31 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "data_original": "2026-12-18T17:37:33-05:00",
+      "titulo_original": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "data_original": "Sat, 19 Dec 2026 21:26:42 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "data_original": "2026-12-18T14:01:12-05:00",
+      "titulo_original": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "data_original": "Sat, 19 Dec 2026 20:43:28 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "data_original": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The best gadgets to make traveling easier this holiday season",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "data_original": "Sat, 19 Dec 2026 17:23:18 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -147,6 +182,34 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
       "data_original": "Thu, 17 Dec 2026 22:55:45 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
+      "data_original": "Fri, 18 Dec 2026 22:49:55 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
+      "data_original": "Fri, 18 Dec 2026 20:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "data_original": "2026-12-18T17:37:33-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "data_original": "2026-12-18T14:01:12-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -637,69 +700,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
       "data_original": "2026-12-15T13:46:25-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-      "data_original": "Tue, 15 Dec 2026 18:44:04 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
-      "data_original": "Tue, 15 Dec 2026 16:50:53 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Nvidia reportedly pauses AI chip shipments to China",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "data_original": "Tue, 15 Dec 2026 15:11:14 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "data_original": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "data_original": "Tue, 15 Dec 2026 12:41:58 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Apple's Siri AI is now on HomePod mini 2",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
-      "data_original": "Tue, 15 Dec 2026 03:53:29 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "UK orders Meta to open WhatsApp to third-party AI agents",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-      "data_original": "Tue, 15 Dec 2026 02:44:35 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
-      "data_original": "Tue, 15 Dec 2026 01:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Claude can build widgets for iOS and Android devices",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-      "data_original": "Mon, 14 Dec 2026 21:21:53 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

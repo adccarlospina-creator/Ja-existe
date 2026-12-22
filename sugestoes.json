@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-21T17:55:41.769001+00:00",
+  "recolhido_em_utc": "2026-12-22T15:53:33.616660+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -70,6 +70,167 @@
       "fonte": "Nuno Agonia (YouTube)",
       "url": "https://www.youtube.com/watch?v=AruZnn-J0Hs",
       "data_original": "2026-10-21T13:59:46+00:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How to protect your devices before a power outage",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2347188/protect-your-devices-before-power-outage/",
+      "data_original": "Tue, 22 Dec 2026 13:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Chinese companies showed us that smartphones don't have to fold to be interesting",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/",
+      "data_original": "Tue, 22 Dec 2026 13:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Ozlo Sleepbuds 2 review: Possibly the most comfortable way to wear headphones at night",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2353180/ozlo-sleepbuds-2-review/",
+      "data_original": "Tue, 22 Dec 2026 13:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Slate's no-frills electric pickup is now in production",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/",
+      "data_original": "Tue, 22 Dec 2026 12:11:26 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta launches Muse Network, letting users' personal AI agents work together",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+      "data_original": "Mon, 21 Dec 2026 23:50:55 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Epic Games bans the use of its game code and content for AI training",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+      "data_original": "Mon, 21 Dec 2026 21:33:20 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "data_original": "2026-12-22T08:27:18-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The smart home in 2026 was all talk",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "data_original": "2026-12-22T07:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "data_original": "Tue, 22 Dec 2026 13:33:18 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "data_original": "Mon, 21 Dec 2026 21:55:48 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "data_original": "Mon, 21 Dec 2026 21:46:02 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "data_original": "Mon, 21 Dec 2026 21:35:40 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "data_original": "Mon, 21 Dec 2026 21:31:09 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "data_original": "Mon, 21 Dec 2026 20:14:47 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "data_original": "Mon, 21 Dec 2026 19:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Another AI employee leaves Google over frontier pacing concerns",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "data_original": "Mon, 21 Dec 2026 18:13:37 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "data_original": "Mon, 21 Dec 2026 18:05:35 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Earendil releases Pi Roam, an open source agentic operating system",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "data_original": "Mon, 21 Dec 2026 17:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "data_original": "Mon, 21 Dec 2026 16:42:11 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "data_original": "Mon, 21 Dec 2026 14:52:36 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "data_original": "Mon, 21 Dec 2026 14:34:10 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "data_original": "Mon, 21 Dec 2026 01:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "‘Dune’ director says ‘there’s no AI in the film’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "data_original": "Sun, 20 Dec 2026 21:48:42 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -147,48 +308,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "data_original": "2026-12-20T21:03:04-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Earendil releases Pi Roam, an open-source agentic operating system",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "data_original": "Mon, 21 Dec 2026 17:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "data_original": "Mon, 21 Dec 2026 16:42:11 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "data_original": "Mon, 21 Dec 2026 14:52:36 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "data_original": "Mon, 21 Dec 2026 14:34:10 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "data_original": "Mon, 21 Dec 2026 01:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "‘Dune’ director says ‘there’s no AI in the film’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "data_original": "Sun, 20 Dec 2026 21:48:42 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -581,125 +700,6 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
       "data_original": "Thu, 17 Dec 2026 01:25:21 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "data_original": "Thu, 17 Dec 2026 01:09:22 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "data_original": "Thu, 17 Dec 2026 00:21:58 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
-      "data_original": "Wed, 16 Dec 2026 22:40:04 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Tesla kicks off regulatory push to bring robotaxi service to California",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-      "data_original": "Wed, 16 Dec 2026 22:30:49 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google launches Titanium, its first dedicated frontier cyber model",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "data_original": "Wed, 16 Dec 2026 22:01:11 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "State AGs say they don’t need new laws to rein in frontier AI",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "data_original": "Wed, 16 Dec 2026 20:48:54 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-      "data_original": "Wed, 16 Dec 2026 20:40:08 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Muse arrives on Meta AI glasses in the US",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "data_original": "Wed, 16 Dec 2026 20:38:07 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "data_original": "Wed, 16 Dec 2026 17:39:53 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Trettitre Retro Ambient Audio System review: A compact, stylish hub for all your physical music",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/",
-      "data_original": "Wed, 16 Dec 2026 12:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Motorola plans foldable phone launch on January 6 at CES 2027",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
-      "data_original": "Tue, 15 Dec 2026 22:36:34 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "New York Times enters AI content partnership with Google",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
-      "data_original": "Tue, 15 Dec 2026 19:30:36 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "I tested several cases for the Switch 2 and these are the best",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-      "data_original": "2026-12-16T13:31:40-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "You can talk to Muse on Meta’s AI smart glasses now",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "data_original": "2026-12-16T13:30:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google scraps plan to force schools to allow AI summaries to use search",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "data_original": "2026-12-16T13:20:59-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI thinks AI agents need to get simpler",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "data_original": "2026-12-16T11:33:19-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
-      "data_original": "2026-12-16T11:00:00-05:00",
       "estado": "POR VERIFICAR"
     }
   ],

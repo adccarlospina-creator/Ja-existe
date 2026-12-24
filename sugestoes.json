@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-23T15:48:30.433465+00:00",
+  "recolhido_em_utc": "2026-12-24T15:42:42.794560+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -73,6 +73,41 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+      "data_original": "Thu, 24 Dec 2026 13:55:27 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "data_original": "Thu, 24 Dec 2026 12:44:45 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How to watch the 2026 NFL Christmas games without cable",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
+      "data_original": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+      "data_original": "Thu, 24 Dec 2026 07:53:55 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "That AI wearable you don't like just got worse (again)",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+      "data_original": "Wed, 23 Dec 2026 16:14:04 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
@@ -87,45 +122,73 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
-      "data_original": "Tue, 22 Dec 2026 16:51:21 +0000",
+      "titulo_original": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "data_original": "2026-12-24T10:30:00-05:00",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Friend’s AI pendant is now $999 per month",
+      "titulo_original": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "data_original": "2026-12-23T09:03:21-05:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "data_original": "2026-12-24T08:08:03-05:00",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+      "titulo_original": "Meta ordered to stop selling smart glasses in the Netherlands",
       "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-      "data_original": "2026-12-23T08:30:00-05:00",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "data_original": "2026-12-24T07:34:55-05:00",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "The year wearables got creepy",
+      "titulo_original": "The FCC is retroactively banning ‘DJI white-label’ products",
       "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-      "data_original": "2026-12-23T08:00:00-05:00",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "data_original": "2026-12-24T06:27:03-05:00",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Meta is glasslighting me on smart glasses privacy",
+      "titulo_original": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "data_original": "2026-12-23T07:30:00-05:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "data_original": "2026-12-24T05:50:37-05:00",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "data_original": "2026-12-22T17:54:35-05:00",
+      "titulo_original": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "data_original": "Thu, 24 Dec 2026 13:45:26 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "data_original": "Wed, 23 Dec 2026 22:19:38 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "data_original": "Wed, 23 Dec 2026 18:51:10 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "data_original": "Wed, 23 Dec 2026 18:12:10 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "data_original": "Wed, 23 Dec 2026 16:43:29 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -175,6 +238,48 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
       "data_original": "Mon, 21 Dec 2026 21:46:02 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
+      "data_original": "Tue, 22 Dec 2026 16:51:21 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Friend’s AI pendant is now $999 per month",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "data_original": "2026-12-23T09:03:21-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+      "data_original": "2026-12-23T08:30:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The year wearables got creepy",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+      "data_original": "2026-12-23T08:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta is glasslighting me on smart glasses privacy",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "data_original": "2026-12-23T07:30:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "data_original": "2026-12-22T17:54:35-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -595,111 +700,6 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
       "data_original": "Thu, 17 Dec 2026 20:17:58 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic adds live translation and more voice controls to its AI chatbot",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
-      "data_original": "Thu, 17 Dec 2026 19:05:41 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Spotify will let you stream imported audio files on other devices",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
-      "data_original": "Thu, 17 Dec 2026 16:14:32 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "data_original": "2026-12-17T21:01:55-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-      "data_original": "Thu, 17 Dec 2026 17:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-      "data_original": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "data_original": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-      "data_original": "Thu, 17 Dec 2026 16:57:03 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The new Apple products and services you can expect in 2027",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
-      "data_original": "Thu, 17 Dec 2026 13:15:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Honor Magic9 Pro Max review: A powerful flagship phone that looks a little too familiar",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2347863/honor-magic9-pro-max-review/",
-      "data_original": "Thu, 17 Dec 2026 13:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "VPN provider Windscribe is moving out of Canada after surveillance law passes",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2349007/vpn-provider-windscribe-is-moving-out-of-canada-after-surveillance-law-passes/",
-      "data_original": "Thu, 17 Dec 2026 12:34:21 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The Justice Department was targeted in an AI-powered cyberattack",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
-      "data_original": "Thu, 17 Dec 2026 01:39:32 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
-      "data_original": "Wed, 16 Dec 2026 21:43:25 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
-      "data_original": "Wed, 16 Dec 2026 20:46:19 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
-      "data_original": "Wed, 16 Dec 2026 19:33:04 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
-      "data_original": "Wed, 16 Dec 2026 18:06:54 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

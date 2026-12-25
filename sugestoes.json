@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-24T15:42:42.794560+00:00",
+  "recolhido_em_utc": "2026-12-25T15:44:26.878897+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -73,6 +73,20 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "4 new Tesla models making their debut in 2027",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+      "data_original": "Thu, 24 Dec 2026 21:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Samsung's new mobile chief says he will put existing Galaxy users first",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
+      "data_original": "Thu, 24 Dec 2026 15:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
@@ -108,20 +122,6 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
-      "data_original": "Wed, 23 Dec 2026 07:12:08 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "SpaceX recovers its entire Starship launch vehicle for the first time",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
-      "data_original": "Wed, 23 Dec 2026 01:40:59 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
       "titulo_original": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
       "fonte": "The Verge",
       "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
@@ -150,14 +150,21 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "data_original": "2026-12-24T05:50:37-05:00",
+      "titulo_original": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "data_original": "Thu, 24 Dec 2026 22:32:42 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "titulo_original": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "data_original": "Thu, 24 Dec 2026 16:38:02 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
       "data_original": "Thu, 24 Dec 2026 13:45:26 +0000",
@@ -217,6 +224,27 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "data_original": "Tue, 22 Dec 2026 16:41:50 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+      "data_original": "Wed, 23 Dec 2026 07:12:08 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "SpaceX recovers its entire Starship launch vehicle for the first time",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+      "data_original": "Wed, 23 Dec 2026 01:40:59 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "data_original": "2026-12-24T05:50:37-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -672,34 +700,6 @@
       "fonte": "Nuno Agonia (YouTube)",
       "url": "https://www.youtube.com/watch?v=iYDhhJJUlX8",
       "data_original": "2026-09-28T15:37:19+00:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
-      "data_original": "Fri, 18 Dec 2026 11:19:43 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
-      "data_original": "Fri, 18 Dec 2026 09:02:13 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
-      "data_original": "Fri, 18 Dec 2026 00:09:49 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Faraday Future is selling its EV business to focus on 'Physical AI'",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
-      "data_original": "Thu, 17 Dec 2026 20:17:58 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

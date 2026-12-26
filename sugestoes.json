@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-25T15:44:26.878897+00:00",
+  "recolhido_em_utc": "2026-12-26T14:54:46.191876+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -73,6 +73,20 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "New laws were supposed to stop spam calls, so why are you getting more of them?",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/",
+      "data_original": "Sat, 26 Dec 2026 13:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Which smart glasses have the best battery life?",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/",
+      "data_original": "Sat, 26 Dec 2026 13:15:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "4 new Tesla models making their debut in 2027",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
@@ -101,27 +115,6 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "How to watch the 2026 NFL Christmas games without cable",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
-      "data_original": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
-      "data_original": "Thu, 24 Dec 2026 07:53:55 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "That AI wearable you don't like just got worse (again)",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
-      "data_original": "Wed, 23 Dec 2026 16:14:04 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
       "titulo_original": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
       "fonte": "The Verge",
       "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
@@ -143,10 +136,10 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "data_original": "2026-12-24T06:27:03-05:00",
+      "titulo_original": "2026 was the year AI pace-quitting became a thing",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "data_original": "Fri, 25 Dec 2026 23:25:29 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -224,6 +217,34 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "data_original": "Tue, 22 Dec 2026 16:41:50 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How to watch the 2026 NFL Christmas games without cable",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
+      "data_original": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+      "data_original": "Thu, 24 Dec 2026 07:53:55 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "That AI wearable you don't like just got worse (again)",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+      "data_original": "Wed, 23 Dec 2026 16:14:04 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "data_original": "2026-12-24T06:27:03-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -679,27 +700,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "data_original": "2026-12-18T17:37:33-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "data_original": "2026-12-18T14:01:12-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "data_original": "Thu, 17 Dec 2026 18:29:37 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Gadgets de 50€ que vais MESMO querer ter!",
-      "fonte": "Nuno Agonia (YouTube)",
-      "url": "https://www.youtube.com/watch?v=iYDhhJJUlX8",
-      "data_original": "2026-09-28T15:37:19+00:00",
       "estado": "POR VERIFICAR"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-26T14:54:46.191876+00:00",
+  "recolhido_em_utc": "2026-12-27T15:21:38.378196+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -73,45 +73,45 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "New laws were supposed to stop spam calls, so why are you getting more of them?",
+      "titulo_original": "Android XR is more than just headsets and glasses",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/",
-      "data_original": "Sat, 26 Dec 2026 13:30:00 +0000",
+      "url": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
+      "data_original": "Sun, 27 Dec 2026 13:45:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Which smart glasses have the best battery life?",
+      "titulo_original": "Stop using your cheap smart plugs — they could be a security risk",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/",
-      "data_original": "Sat, 26 Dec 2026 13:15:00 +0000",
+      "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+      "data_original": "Sun, 27 Dec 2026 00:30:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "4 new Tesla models making their debut in 2027",
+      "titulo_original": "10 devices that can be powered by an Ethernet cable",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
-      "data_original": "Thu, 24 Dec 2026 21:00:00 +0000",
+      "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+      "data_original": "Sun, 27 Dec 2026 00:15:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Samsung's new mobile chief says he will put existing Galaxy users first",
+      "titulo_original": "3 things to consider when buying a new Samsung phone",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
-      "data_original": "Thu, 24 Dec 2026 15:45:00 +0000",
+      "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
+      "data_original": "Sat, 26 Dec 2026 22:30:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+      "titulo_original": "Apple will let you customize its products — here's how to do it",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
-      "data_original": "Thu, 24 Dec 2026 13:55:27 +0000",
+      "url": "https://www.engadget.com/2352898/apple-product-customization-guide/",
+      "data_original": "Sat, 26 Dec 2026 22:00:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
-      "data_original": "Thu, 24 Dec 2026 12:44:45 +0000",
+      "titulo_original": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "data_original": "2026-12-27T09:00:00-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -129,10 +129,17 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "data_original": "2026-12-24T07:34:55-05:00",
+      "titulo_original": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "data_original": "Sat, 26 Dec 2026 21:30:32 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "data_original": "Sat, 26 Dec 2026 18:25:12 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -196,6 +203,55 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
       "data_original": "Wed, 23 Dec 2026 14:24:32 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "New laws were supposed to stop spam calls, so why are you getting more of them?",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/",
+      "data_original": "Sat, 26 Dec 2026 13:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Which smart glasses have the best battery life?",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/",
+      "data_original": "Sat, 26 Dec 2026 13:15:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "4 new Tesla models making their debut in 2027",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+      "data_original": "Thu, 24 Dec 2026 21:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Samsung's new mobile chief says he will put existing Galaxy users first",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
+      "data_original": "Thu, 24 Dec 2026 15:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+      "data_original": "Thu, 24 Dec 2026 13:55:27 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "data_original": "Thu, 24 Dec 2026 12:44:45 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "data_original": "2026-12-24T07:34:55-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -644,62 +700,6 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "data_original": "Fri, 18 Dec 2026 23:43:27 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "data_original": "Fri, 18 Dec 2026 22:19:44 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "data_original": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI adds live video chat to ChatGPT",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "data_original": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Thinking Machines launches its real-time AI model in limited preview",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "data_original": "Fri, 18 Dec 2026 01:32:25 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "data_original": "Thu, 17 Dec 2026 22:55:45 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
-      "data_original": "Fri, 18 Dec 2026 22:49:55 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
-      "data_original": "Fri, 18 Dec 2026 20:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "data_original": "2026-12-18T17:37:33-05:00",
       "estado": "POR VERIFICAR"
     }
   ],

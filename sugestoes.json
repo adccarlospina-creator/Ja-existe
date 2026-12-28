@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-27T15:21:38.378196+00:00",
+  "recolhido_em_utc": "2026-12-28T19:02:04.025390+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -73,38 +73,45 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Android XR is more than just headsets and glasses",
+      "titulo_original": "This car gadget might be illegal to use in your state",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
-      "data_original": "Sun, 27 Dec 2026 13:45:00 +0000",
+      "url": "https://www.engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state/",
+      "data_original": "Mon, 28 Dec 2026 16:15:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Stop using your cheap smart plugs — they could be a security risk",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
-      "data_original": "Sun, 27 Dec 2026 00:30:00 +0000",
+      "titulo_original": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "data_original": "2026-12-28T12:16:06-05:00",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "10 devices that can be powered by an Ethernet cable",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
-      "data_original": "Sun, 27 Dec 2026 00:15:00 +0000",
+      "titulo_original": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "data_original": "2026-12-28T10:13:10-05:00",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "3 things to consider when buying a new Samsung phone",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
-      "data_original": "Sat, 26 Dec 2026 22:30:00 +0000",
+      "titulo_original": "I’m ready to hand my inbox over to AI",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "data_original": "2026-12-28T08:00:00-05:00",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Apple will let you customize its products — here's how to do it",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2352898/apple-product-customization-guide/",
-      "data_original": "Sat, 26 Dec 2026 22:00:00 +0000",
+      "titulo_original": "The year AI broke our faith in the written world",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "data_original": "2026-12-28T07:30:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The AI race to where?",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "data_original": "2026-12-28T07:00:00-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -115,17 +122,17 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "data_original": "2026-12-24T10:30:00-05:00",
+      "titulo_original": "Energy storage had a big 2026. Its future looks even brighter.",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "data_original": "Mon, 28 Dec 2026 14:04:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "data_original": "2026-12-24T08:08:03-05:00",
+      "titulo_original": "Elizabeth Holmes has a new legal team",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "data_original": "Sun, 27 Dec 2026 20:46:37 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -161,6 +168,55 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
       "data_original": "Thu, 24 Dec 2026 16:38:02 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Android XR is more than just headsets and glasses",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
+      "data_original": "Sun, 27 Dec 2026 13:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Stop using your cheap smart plugs — they could be a security risk",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+      "data_original": "Sun, 27 Dec 2026 00:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "10 devices that can be powered by an Ethernet cable",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+      "data_original": "Sun, 27 Dec 2026 00:15:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "3 things to consider when buying a new Samsung phone",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
+      "data_original": "Sat, 26 Dec 2026 22:30:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Apple will let you customize its products — here's how to do it",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2352898/apple-product-customization-guide/",
+      "data_original": "Sat, 26 Dec 2026 22:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "data_original": "2026-12-24T10:30:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "data_original": "2026-12-24T08:08:03-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -644,62 +700,6 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "data_original": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The best gadgets to make traveling easier this holiday season",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-      "data_original": "Sat, 19 Dec 2026 17:23:18 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "9 cool Googlebook tricks new owners should know",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2345374/googlebook-tricks-new-owners-should-know/",
-      "data_original": "Sun, 20 Dec 2026 13:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How AI solved a 200-year-old art mystery in less than 30 minutes",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
-      "data_original": "Sat, 19 Dec 2026 22:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
-      "data_original": "Sat, 19 Dec 2026 21:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "data_original": "2026-12-20T06:59:15-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The year AI got better, and the backlash got worse",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "data_original": "2026-12-19T10:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Of course AI can’t make GTA VI",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "data_original": "2026-12-19T09:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "data_original": "Fri, 18 Dec 2026 23:43:27 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

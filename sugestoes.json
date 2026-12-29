@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-28T19:02:04.025390+00:00",
+  "recolhido_em_utc": "2026-12-29T16:32:42.872956+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -73,10 +73,59 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "This car gadget might be illegal to use in your state",
+      "titulo_original": "New LG Gram Pro laptops just dropped ahead of CES 2027",
       "fonte": "Engadget",
-      "url": "https://www.engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state/",
-      "data_original": "Mon, 28 Dec 2026 16:15:00 +0000",
+      "url": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
+      "data_original": "Tue, 29 Dec 2026 16:21:06 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google says a hacker stole code from two of its Gemini AI models",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+      "data_original": "Tue, 29 Dec 2026 16:10:24 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "5 smartphone releases you can expect in 2027",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2358549/expected-smartphone-releases-in-2027/",
+      "data_original": "Tue, 29 Dec 2026 13:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How you can give your old router new life as a guest network access point",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point/",
+      "data_original": "Tue, 29 Dec 2026 13:15:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "data_original": "2026-12-29T11:30:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "A new app tries to redefine your relationship with phone calls",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "data_original": "2026-12-29T09:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "PlayStation has been training AI on your personal data for months",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "data_original": "2026-12-29T08:57:14-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic removes Claude feature that silently scanned your devices",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "data_original": "2026-12-29T06:11:29-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -84,6 +133,76 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
       "data_original": "2026-12-28T12:16:06-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "data_original": "Tue, 29 Dec 2026 16:05:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI will get cheaper to use, and pricier to build, in 2027",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "data_original": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "data_original": "Mon, 28 Dec 2026 22:30:28 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Can a word-guessing game keep AI under control?",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "data_original": "Mon, 28 Dec 2026 21:27:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "data_original": "Mon, 28 Dec 2026 20:33:01 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "data_original": "Mon, 28 Dec 2026 19:41:10 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How Hinge is courting an AI-wary Gen Z",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "data_original": "Mon, 28 Dec 2026 19:08:14 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Energy storage had a big 2026. Its future looks even brighter.",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "data_original": "Mon, 28 Dec 2026 14:04:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Elizabeth Holmes has a new legal team",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "data_original": "Sun, 27 Dec 2026 20:46:37 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "This car gadget might be illegal to use in your state",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state/",
+      "data_original": "Mon, 28 Dec 2026 16:15:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -119,20 +238,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
       "data_original": "2026-12-27T09:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Energy storage had a big 2026. Its future looks even brighter.",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-      "data_original": "Mon, 28 Dec 2026 14:04:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Elizabeth Holmes has a new legal team",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "data_original": "Sun, 27 Dec 2026 20:46:37 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -595,111 +700,6 @@
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit/",
       "data_original": "Mon, 21 Dec 2026 17:15:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
-      "data_original": "Mon, 21 Dec 2026 12:34:08 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "This website sells Apple products you can't buy from Apple itself",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2345214/apple-unsold-products/",
-      "data_original": "Mon, 21 Dec 2026 01:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How you can give your old Apple Watch a new purpose around your home",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
-      "data_original": "Mon, 21 Dec 2026 00:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "8 popular '90s gadgets you can still experience today",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
-      "data_original": "Mon, 21 Dec 2026 00:15:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
-      "data_original": "Sun, 20 Dec 2026 22:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "data_original": "2026-12-21T10:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Instinct is the first AI agent given access to Amazon listings",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "data_original": "2026-12-21T09:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "When we look at AI all we see is ourselves",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "data_original": "2026-12-21T07:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "data_original": "2026-12-20T21:03:04-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "US Senate passes new chip export controls",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "data_original": "Sun, 20 Dec 2026 21:05:06 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "data_original": "Sun, 20 Dec 2026 17:26:34 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "data_original": "Sun, 20 Dec 2026 16:10:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      "data_original": "Sat, 19 Dec 2026 21:26:42 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "data_original": "Sat, 19 Dec 2026 20:43:28 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "data_original": "Sat, 19 Dec 2026 20:05:57 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

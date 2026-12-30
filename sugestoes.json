@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-29T16:32:42.872956+00:00",
+  "recolhido_em_utc": "2026-12-30T16:58:59.592699+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -73,6 +73,55 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "Grado GW200 review: Open-back sound that sizzles, with the usual caveats",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2359214/grado-gw200-review/",
+      "data_original": "Wed, 30 Dec 2026 13:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta AI chief says 'humans are so stupid' in leaked comments",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+      "data_original": "Tue, 29 Dec 2026 22:49:58 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How long is a new Samsung Galaxy phone actually supposed to last?",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
+      "data_original": "Tue, 29 Dec 2026 21:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "These 5 MacBook Pro settings can help boost your productivity",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
+      "data_original": "Tue, 29 Dec 2026 19:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+      "data_original": "Tue, 29 Dec 2026 18:23:59 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Polymega Remix review: Retro console emulation made easy",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2358912/polymega-remix-review/",
+      "data_original": "Tue, 29 Dec 2026 17:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "data_original": "Tue, 29 Dec 2026 16:40:41 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "New LG Gram Pro laptops just dropped ahead of CES 2027",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
@@ -80,24 +129,45 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Google says a hacker stole code from two of its Gemini AI models",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
-      "data_original": "Tue, 29 Dec 2026 16:10:24 +0000",
+      "titulo_original": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "data_original": "2026-12-30T09:28:47-05:00",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "5 smartphone releases you can expect in 2027",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2358549/expected-smartphone-releases-in-2027/",
-      "data_original": "Tue, 29 Dec 2026 13:45:00 +0000",
+      "titulo_original": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "data_original": "2026-12-30T09:00:00-05:00",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "How you can give your old router new life as a guest network access point",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point/",
-      "data_original": "Tue, 29 Dec 2026 13:15:00 +0000",
+      "titulo_original": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "data_original": "2026-12-30T08:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The year AI hacked it all",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "data_original": "2026-12-30T07:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "data_original": "2026-12-30T06:00:48-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "data_original": "2026-12-29T17:44:41-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -108,31 +178,38 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "A new app tries to redefine your relationship with phone calls",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-      "data_original": "2026-12-29T09:00:00-05:00",
+      "titulo_original": "How to get the AI pop-ups in your Google Docs to go away",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "data_original": "Wed, 30 Dec 2026 15:27:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "PlayStation has been training AI on your personal data for months",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "data_original": "2026-12-29T08:57:14-05:00",
+      "titulo_original": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "data_original": "Wed, 30 Dec 2026 15:00:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Anthropic removes Claude feature that silently scanned your devices",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "data_original": "2026-12-29T06:11:29-05:00",
+      "titulo_original": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "data_original": "Wed, 30 Dec 2026 00:02:26 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "data_original": "2026-12-28T12:16:06-05:00",
+      "titulo_original": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "data_original": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "data_original": "Tue, 29 Dec 2026 19:44:30 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -182,6 +259,55 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
       "data_original": "Mon, 28 Dec 2026 19:08:14 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google says a hacker stole code from two of its Gemini AI models",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+      "data_original": "Tue, 29 Dec 2026 16:10:24 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "5 smartphone releases you can expect in 2027",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2358549/expected-smartphone-releases-in-2027/",
+      "data_original": "Tue, 29 Dec 2026 13:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How you can give your old router new life as a guest network access point",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point/",
+      "data_original": "Tue, 29 Dec 2026 13:15:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "A new app tries to redefine your relationship with phone calls",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "data_original": "2026-12-29T09:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "PlayStation has been training AI on your personal data for months",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "data_original": "2026-12-29T08:57:14-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic removes Claude feature that silently scanned your devices",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "data_original": "2026-12-29T06:11:29-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "data_original": "2026-12-28T12:16:06-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -574,132 +700,6 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "data_original": "Mon, 21 Dec 2026 19:30:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Another AI employee leaves Google over frontier pacing concerns",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "data_original": "Mon, 21 Dec 2026 18:13:37 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "data_original": "Mon, 21 Dec 2026 18:05:35 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How to protect your devices before a power outage",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2347188/protect-your-devices-before-power-outage/",
-      "data_original": "Tue, 22 Dec 2026 13:45:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Chinese companies showed us that smartphones don't have to fold to be interesting",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/",
-      "data_original": "Tue, 22 Dec 2026 13:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Ozlo Sleepbuds 2 review: Possibly the most comfortable way to wear headphones at night",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2353180/ozlo-sleepbuds-2-review/",
-      "data_original": "Tue, 22 Dec 2026 13:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Slate's no-frills electric pickup is now in production",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/",
-      "data_original": "Tue, 22 Dec 2026 12:11:26 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta launches Muse Network, letting users' personal AI agents work together",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-      "data_original": "Mon, 21 Dec 2026 23:50:55 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Epic Games bans the use of its game code and content for AI training",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
-      "data_original": "Mon, 21 Dec 2026 21:33:20 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "data_original": "2026-12-22T08:27:18-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The smart home in 2026 was all talk",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-      "data_original": "2026-12-22T07:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Earendil releases Pi Roam, an open source agentic operating system",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "data_original": "Mon, 21 Dec 2026 17:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "data_original": "Mon, 21 Dec 2026 16:42:11 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "data_original": "Mon, 21 Dec 2026 14:52:36 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "data_original": "Mon, 21 Dec 2026 14:34:10 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "data_original": "Mon, 21 Dec 2026 01:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "‘Dune’ director says ‘there’s no AI in the film’",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "data_original": "Sun, 20 Dec 2026 21:48:42 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI just announced a program that will give select companies access to its most advanced models",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
-      "data_original": "Mon, 21 Dec 2026 17:17:57 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Smart TV updates aren't always for your benefit — Here's why",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit/",
-      "data_original": "Mon, 21 Dec 2026 17:15:00 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

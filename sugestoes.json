@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-30T16:58:59.592699+00:00",
+  "recolhido_em_utc": "2026-12-31T16:25:59.280168+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -73,59 +73,24 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "US lists which cybersecurity standards are most at risk from AI cracking",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+      "data_original": "Thu, 31 Dec 2026 10:42:58 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "data_original": "Wed, 30 Dec 2026 18:56:55 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "Grado GW200 review: Open-back sound that sizzles, with the usual caveats",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2359214/grado-gw200-review/",
       "data_original": "Wed, 30 Dec 2026 13:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta AI chief says 'humans are so stupid' in leaked comments",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
-      "data_original": "Tue, 29 Dec 2026 22:49:58 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "How long is a new Samsung Galaxy phone actually supposed to last?",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
-      "data_original": "Tue, 29 Dec 2026 21:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "These 5 MacBook Pro settings can help boost your productivity",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
-      "data_original": "Tue, 29 Dec 2026 19:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
-      "data_original": "Tue, 29 Dec 2026 18:23:59 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Polymega Remix review: Retro console emulation made easy",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2358912/polymega-remix-review/",
-      "data_original": "Tue, 29 Dec 2026 17:00:00 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
-      "data_original": "Tue, 29 Dec 2026 16:40:41 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "New LG Gram Pro laptops just dropped ahead of CES 2027",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
-      "data_original": "Tue, 29 Dec 2026 16:21:06 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -157,24 +122,10 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "data_original": "2026-12-30T06:00:48-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "data_original": "2026-12-29T17:44:41-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "data_original": "2026-12-29T11:30:00-05:00",
+      "titulo_original": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "data_original": "Thu, 31 Dec 2026 16:00:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -238,6 +189,76 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "data_original": "Mon, 28 Dec 2026 21:27:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta AI chief says 'humans are so stupid' in leaked comments",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+      "data_original": "Tue, 29 Dec 2026 22:49:58 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "How long is a new Samsung Galaxy phone actually supposed to last?",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
+      "data_original": "Tue, 29 Dec 2026 21:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "These 5 MacBook Pro settings can help boost your productivity",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
+      "data_original": "Tue, 29 Dec 2026 19:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+      "data_original": "Tue, 29 Dec 2026 18:23:59 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Polymega Remix review: Retro console emulation made easy",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2358912/polymega-remix-review/",
+      "data_original": "Tue, 29 Dec 2026 17:00:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "data_original": "Tue, 29 Dec 2026 16:40:41 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "New LG Gram Pro laptops just dropped ahead of CES 2027",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
+      "data_original": "Tue, 29 Dec 2026 16:21:06 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "data_original": "2026-12-30T06:00:48-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "data_original": "2026-12-29T17:44:41-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "data_original": "2026-12-29T11:30:00-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -679,27 +700,6 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
       "data_original": "Mon, 21 Dec 2026 21:35:40 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "data_original": "Mon, 21 Dec 2026 21:31:09 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "data_original": "Mon, 21 Dec 2026 20:14:47 +0000",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "data_original": "Mon, 21 Dec 2026 19:30:00 +0000",
       "estado": "POR VERIFICAR"
     }
   ],

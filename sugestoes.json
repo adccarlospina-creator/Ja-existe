@@ -1,5 +1,5 @@
 {
-  "recolhido_em_utc": "2026-12-31T16:25:59.280168+00:00",
+  "recolhido_em_utc": "2027-01-01T16:42:27.139226+00:00",
   "nota": "Títulos e vídeos são pistas para revisão humana, não provas de lançamento. Nunca publicar sem confirmar a fonte oficial.",
   "sugestoes": [
     {
@@ -73,6 +73,13 @@
       "estado": "POR VERIFICAR"
     },
     {
+      "titulo_original": "FCC grants second approval for an orbital AI data center",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+      "data_original": "Fri, 01 Jan 2027 03:39:33 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
       "titulo_original": "US lists which cybersecurity standards are most at risk from AI cracking",
       "fonte": "Engadget",
       "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
@@ -94,31 +101,24 @@
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "titulo_original": "Meet the new tech laws of 2027",
       "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "data_original": "2026-12-30T09:28:47-05:00",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "data_original": "2027-01-01T08:00:00-05:00",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "data_original": "2026-12-30T09:00:00-05:00",
+      "titulo_original": "AI is coming up with math that even experts find strange",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "data_original": "Thu, 31 Dec 2026 19:27:58 +0000",
       "estado": "POR VERIFICAR"
     },
     {
-      "titulo_original": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "data_original": "2026-12-30T08:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The year AI hacked it all",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "data_original": "2026-12-30T07:00:00-05:00",
+      "titulo_original": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "fonte": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "data_original": "Thu, 31 Dec 2026 18:30:00 +0000",
       "estado": "POR VERIFICAR"
     },
     {
@@ -175,6 +175,34 @@
       "fonte": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "data_original": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "data_original": "2026-12-30T09:28:47-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "data_original": "2026-12-30T09:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "data_original": "2026-12-30T08:00:00-05:00",
+      "estado": "POR VERIFICAR"
+    },
+    {
+      "titulo_original": "The year AI hacked it all",
+      "fonte": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "data_original": "2026-12-30T07:00:00-05:00",
       "estado": "POR VERIFICAR"
     },
     {
@@ -672,34 +700,6 @@
       "fonte": "The Verge",
       "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
       "data_original": "2026-12-23T08:30:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "The year wearables got creepy",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-      "data_original": "2026-12-23T08:00:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Meta is glasslighting me on smart glasses privacy",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "data_original": "2026-12-23T07:30:00-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "fonte": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "data_original": "2026-12-22T17:54:35-05:00",
-      "estado": "POR VERIFICAR"
-    },
-    {
-      "titulo_original": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "fonte": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "data_original": "Mon, 21 Dec 2026 21:35:40 +0000",
       "estado": "POR VERIFICAR"
     }
   ],
